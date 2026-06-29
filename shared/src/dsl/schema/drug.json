@@ -1,0 +1,63 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://rx-policy-station.local/schema/drug.json",
+  "title": "Drug",
+  "description": "药品主数据：药品编码、名称、ATC 分类、严重程度、单位。单位约束：抗肿瘤药 mg、抗菌药 g、心血管 mg、激素 mg、造影剂 ml。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["drug_code", "name", "category", "severity", "dose_unit"],
+  "properties": {
+    "drug_code": {
+      "type": "string",
+      "pattern": "^[A-Z0-9_-]{4,32}$",
+      "description": "院内药品编码（与药品字典对齐）"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "atc_code": {
+      "type": "string",
+      "pattern": "^[A-Z][0-9]{2}[A-Z0-9]{2}[A-Z0-9]{2}$",
+      "description": "ATC 分类编码（用于白名单函数分类匹配）"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "antimicrobial",
+        "analgesic_antipyretic",
+        "cardiovascular",
+        "antineoplastic",
+        "hormonal",
+        "contrast_media",
+        "gastrointestinal",
+        "nephrotoxic",
+        "hepatotoxic",
+        "psychotropic",
+        "immunosuppressant",
+        "other"
+      ]
+    },
+    "severity": {
+      "type": "string",
+      "enum": ["low", "moderate", "high", "critical"],
+      "description": "药品本身风险等级（critical 通常为高警示药品）"
+    },
+    "dose_unit": {
+      "type": "string",
+      "enum": ["mg", "g", "ml", "iu", "ug", "tablet", "vial"],
+      "description": "本药品的标准计量单位（用于 dose 与单位一致性校验）"
+    },
+    "knowledge_source": {
+      "type": "string",
+      "enum": ["meikang", "datong", "winning", "national", "manual"],
+      "description": "知识库来源（美康 / 大通 / 卫宁 / 国家版 / 手工录入）"
+    },
+    "knowledge_version": {
+      "type": "string",
+      "pattern": "^v\\d+\\.\\d+\\.\\d+$",
+      "description": "知识库版本号（用于规则与知识库版本错配告警）"
+    }
+  }
+}

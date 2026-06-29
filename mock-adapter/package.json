@@ -1,0 +1,27 @@
+{
+  "name": "@rxps/mock-adapter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "rx-policy-station · 模拟 HIS 适配器（FHIR MedicationRequest 子集 + 厂商专有协议 mock）",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "dev:proprietary": "tsx watch src/proprietary/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "start:proprietary": "node dist/proprietary/server.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fastify/cors": "^9.0.1",
+    "@rxps/shared": "*",
+    "dotenv": "^16.4.5",
+    "fastify": "^4.27.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "tsx": "^4.15.7",
+    "typescript": "^5.4.5",
+    "vitest": "^1.6.0"
+  }
+}

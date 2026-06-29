@@ -1,0 +1,6628 @@
+[
+  {
+    "id": "ORD_0001",
+    "patient_hash": "p_0001aabbccddeeff",
+    "department": "PEDIATRICS",
+    "drug_code": "DOXOR_10",
+    "dose": {
+      "value": 1775.91,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-01T00:00:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0001aabbccddeeff",
+      "age": 26,
+      "weight_kg": 71.33,
+      "height_cm": 159,
+      "serum_creatinine_mg_dl": 1.1,
+      "renal_function": "mild",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "DOXOR_10",
+      "name": "多柔比星",
+      "atc_code": "L01DB01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0002",
+    "patient_hash": "p_0002aabbccddeeff",
+    "department": "OBSTETRICS",
+    "drug_code": "OMEPRAZ_20",
+    "dose": {
+      "value": 159.92,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-02T01:07:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0002aabbccddeeff",
+      "age": 50,
+      "weight_kg": 75.53,
+      "height_cm": 150,
+      "serum_creatinine_mg_dl": 0.98,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "OMEPRAZ_20",
+      "name": "奥美拉唑肠溶胶囊",
+      "atc_code": "A02BC01",
+      "category": "gastrointestinal",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0003",
+    "patient_hash": "p_0003aabbccddeeff",
+    "department": "ICU",
+    "drug_code": "PEN_G",
+    "dose": {
+      "value": 954.8,
+      "unit": "iu",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-03T02:14:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0003aabbccddeeff",
+      "age": 43,
+      "weight_kg": 46.36,
+      "height_cm": 156,
+      "serum_creatinine_mg_dl": 1.27,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PEN_G",
+      "name": "青霉素 G",
+      "atc_code": "J01CE01",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "iu"
+    }
+  },
+  {
+    "id": "ORD_0004",
+    "patient_hash": "p_0004aabbccddeeff",
+    "department": "ICU",
+    "drug_code": "AMOX_500",
+    "dose": {
+      "value": 487.96,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-04T03:21:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0004aabbccddeeff",
+      "age": 29,
+      "weight_kg": 77.28,
+      "height_cm": 157,
+      "serum_creatinine_mg_dl": 0.84,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "AMOX_500",
+      "name": "阿莫西林胶囊",
+      "atc_code": "J01CA04",
+      "category": "antimicrobial",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0005",
+    "patient_hash": "p_0005aabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "PEN_G",
+    "dose": {
+      "value": 360.87,
+      "unit": "iu",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-05T04:28:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0005aabbccddeeff",
+      "age": 50,
+      "weight_kg": 79.65,
+      "height_cm": 183,
+      "serum_creatinine_mg_dl": 0.67,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PEN_G",
+      "name": "青霉素 G",
+      "atc_code": "J01CE01",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "iu"
+    }
+  },
+  {
+    "id": "ORD_0006",
+    "patient_hash": "p_0006aabbccddeeff",
+    "department": "ICU",
+    "drug_code": "AZITHRO_500",
+    "dose": {
+      "value": 441.28,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-06T05:35:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0006aabbccddeeff",
+      "age": 47,
+      "weight_kg": 89.98,
+      "height_cm": 152,
+      "serum_creatinine_mg_dl": 1.18,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "AZITHRO_500",
+      "name": "阿奇霉素分散片",
+      "atc_code": "J01FA10",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0007",
+    "patient_hash": "p_0007aabbccddeeff",
+    "department": "NEPHROLOGY",
+    "drug_code": "AMLODIP_5",
+    "dose": {
+      "value": 1485.89,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-07T06:42:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0007aabbccddeeff",
+      "age": 45,
+      "weight_kg": 90.81,
+      "height_cm": 165,
+      "serum_creatinine_mg_dl": 1.06,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "AMLODIP_5",
+      "name": "苯磺酸氨氯地平",
+      "atc_code": "C08CA01",
+      "category": "cardiovascular",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0008",
+    "patient_hash": "p_0008aabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "PEN_G",
+    "dose": {
+      "value": 1423.77,
+      "unit": "iu",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-08T07:49:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0008aabbccddeeff",
+      "age": 45,
+      "weight_kg": 89.51,
+      "height_cm": 165,
+      "serum_creatinine_mg_dl": 1.04,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [
+        {
+          "drug_code": "PEN_G",
+          "atc_prefix": "J01C",
+          "reaction": "皮疹"
+        }
+      ],
+      "history": []
+    },
+    "drug": {
+      "code": "PEN_G",
+      "name": "青霉素 G",
+      "atc_code": "J01CE01",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "iu"
+    }
+  },
+  {
+    "id": "ORD_0009",
+    "patient_hash": "p_0009aabbccddeeff",
+    "department": "ONCOLOGY",
+    "drug_code": "CEFTRIAX_1G",
+    "dose": {
+      "value": 524.05,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-09T08:56:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0009aabbccddeeff",
+      "age": 40,
+      "weight_kg": 86.1,
+      "height_cm": 154,
+      "serum_creatinine_mg_dl": 1.38,
+      "renal_function": "mild",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CEFTRIAX_1G",
+      "name": "头孢曲松钠",
+      "atc_code": "J01DD04",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0010",
+    "patient_hash": "p_000aaabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "ASPIRIN_100",
+    "dose": {
+      "value": 1741.03,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-10T09:03:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_000aaabbccddeeff",
+      "age": 27,
+      "weight_kg": 76.45,
+      "height_cm": 181,
+      "serum_creatinine_mg_dl": 0.86,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "ASPIRIN_100",
+      "name": "阿司匹林肠溶片",
+      "atc_code": "B01AC06",
+      "category": "cardiovascular",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0011",
+    "patient_hash": "p_000baabbccddeeff",
+    "department": "ICU",
+    "drug_code": "PARACET_500",
+    "dose": {
+      "value": 1440.55,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-11T00:10:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_000baabbccddeeff",
+      "age": 60,
+      "weight_kg": 90.41,
+      "height_cm": 157,
+      "serum_creatinine_mg_dl": 1.08,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": true,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PARACET_500",
+      "name": "对乙酰氨基酚",
+      "atc_code": "N02BE01",
+      "category": "analgesic_antipyretic",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0012",
+    "patient_hash": "p_000caabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "IOHEXOL_100",
+    "dose": {
+      "value": 1165.83,
+      "unit": "ml",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-12T01:17:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_000caabbccddeeff",
+      "age": 19,
+      "weight_kg": 56.04,
+      "height_cm": 185,
+      "serum_creatinine_mg_dl": 1.06,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "IOHEXOL_100",
+      "name": "碘海醇注射液",
+      "atc_code": "V08AB02",
+      "category": "contrast_media",
+      "severity": "high",
+      "dose_unit": "ml"
+    }
+  },
+  {
+    "id": "ORD_0013",
+    "patient_hash": "p_000daabbccddeeff",
+    "department": "OBSTETRICS",
+    "drug_code": "PEN_G",
+    "dose": {
+      "value": 1138.09,
+      "unit": "iu",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-13T02:24:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_000daabbccddeeff",
+      "age": 50,
+      "weight_kg": 64.93,
+      "height_cm": 162,
+      "serum_creatinine_mg_dl": 1.32,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PEN_G",
+      "name": "青霉素 G",
+      "atc_code": "J01CE01",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "iu"
+    }
+  },
+  {
+    "id": "ORD_0014",
+    "patient_hash": "p_000eaabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "PACLITAX_300",
+    "dose": {
+      "value": 696.21,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-14T03:31:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_000eaabbccddeeff",
+      "age": 33,
+      "weight_kg": 78.46,
+      "height_cm": 157,
+      "serum_creatinine_mg_dl": 0.74,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PACLITAX_300",
+      "name": "紫杉醇",
+      "atc_code": "L01CD01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0015",
+    "patient_hash": "p_000faabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "CISPLATIN_50",
+    "dose": {
+      "value": 1748.5,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-15T04:38:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_000faabbccddeeff",
+      "age": 60,
+      "weight_kg": 80.6,
+      "height_cm": 182,
+      "serum_creatinine_mg_dl": 1.25,
+      "renal_function": "normal",
+      "hepatic_function": "C",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CISPLATIN_50",
+      "name": "顺铂注射液",
+      "atc_code": "L01XA01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0016",
+    "patient_hash": "p_0010aabbccddeeff",
+    "department": "NEPHROLOGY",
+    "drug_code": "AMLODIP_5",
+    "dose": {
+      "value": 1034.8,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-16T05:45:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0010aabbccddeeff",
+      "age": 25,
+      "weight_kg": 75.94,
+      "height_cm": 179,
+      "serum_creatinine_mg_dl": 0.77,
+      "renal_function": "mild",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "AMLODIP_5",
+      "name": "苯磺酸氨氯地平",
+      "atc_code": "C08CA01",
+      "category": "cardiovascular",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0017",
+    "patient_hash": "p_0011aabbccddeeff",
+    "department": "NEPHROLOGY",
+    "drug_code": "MYCOPHEN_500",
+    "dose": {
+      "value": 1300.07,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-17T06:52:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0011aabbccddeeff",
+      "age": 21,
+      "weight_kg": 53.47,
+      "height_cm": 168,
+      "serum_creatinine_mg_dl": 1.14,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "MYCOPHEN_500",
+      "name": "吗替麦考酚酯",
+      "atc_code": "L04AA06",
+      "category": "immunosuppressant",
+      "severity": "high",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0018",
+    "patient_hash": "p_0012aabbccddeeff",
+    "department": "NEPHROLOGY",
+    "drug_code": "MYCOPHEN_500",
+    "dose": {
+      "value": 1704.87,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-18T07:59:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0012aabbccddeeff",
+      "age": 39,
+      "weight_kg": 88.92,
+      "height_cm": 174,
+      "serum_creatinine_mg_dl": 0.88,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "MYCOPHEN_500",
+      "name": "吗替麦考酚酯",
+      "atc_code": "L04AA06",
+      "category": "immunosuppressant",
+      "severity": "high",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0019",
+    "patient_hash": "p_0013aabbccddeeff",
+    "department": "OBSTETRICS",
+    "drug_code": "VANCO_1G",
+    "dose": {
+      "value": 618.89,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-19T08:06:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0013aabbccddeeff",
+      "age": 49,
+      "weight_kg": 81.32,
+      "height_cm": 184,
+      "serum_creatinine_mg_dl": 1.3,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "VANCO_1G",
+      "name": "万古霉素",
+      "atc_code": "J01XA01",
+      "category": "antimicrobial",
+      "severity": "critical",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0020",
+    "patient_hash": "p_0014aabbccddeeff",
+    "department": "ICU",
+    "drug_code": "VANCO_1G",
+    "dose": {
+      "value": 942.73,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-20T09:13:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0014aabbccddeeff",
+      "age": 45,
+      "weight_kg": 80.82,
+      "height_cm": 178,
+      "serum_creatinine_mg_dl": 1.23,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "VANCO_1G",
+      "name": "万古霉素",
+      "atc_code": "J01XA01",
+      "category": "antimicrobial",
+      "severity": "critical",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0021",
+    "patient_hash": "p_0015aabbccddeeff",
+    "department": "PEDIATRICS",
+    "drug_code": "METOPROLOL_50",
+    "dose": {
+      "value": 930.66,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-21T00:20:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0015aabbccddeeff",
+      "age": 32,
+      "weight_kg": 52.38,
+      "height_cm": 168,
+      "serum_creatinine_mg_dl": 0.81,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "METOPROLOL_50",
+      "name": "酒石酸美托洛尔",
+      "atc_code": "C07AB02",
+      "category": "cardiovascular",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0022",
+    "patient_hash": "p_0016aabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "CEF_OPERAZONE",
+    "dose": {
+      "value": 207.8,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-22T01:27:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0016aabbccddeeff",
+      "age": 55,
+      "weight_kg": 88.53,
+      "height_cm": 165,
+      "serum_creatinine_mg_dl": 1,
+      "renal_function": "normal",
+      "hepatic_function": "C",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CEF_OPERAZONE",
+      "name": "头孢哌酮钠舒巴坦钠",
+      "atc_code": "J01DD62",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0023",
+    "patient_hash": "p_0017aabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "PARACET_500",
+    "dose": {
+      "value": 1101.4,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-23T02:34:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0017aabbccddeeff",
+      "age": 22,
+      "weight_kg": 93.32,
+      "height_cm": 177,
+      "serum_creatinine_mg_dl": 1.13,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PARACET_500",
+      "name": "对乙酰氨基酚",
+      "atc_code": "N02BE01",
+      "category": "analgesic_antipyretic",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0024",
+    "patient_hash": "p_0018aabbccddeeff",
+    "department": "ICU",
+    "drug_code": "MEROPENEM_500",
+    "dose": {
+      "value": 639.85,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-24T03:41:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0018aabbccddeeff",
+      "age": 30,
+      "weight_kg": 78.61,
+      "height_cm": 174,
+      "serum_creatinine_mg_dl": 1.05,
+      "renal_function": "normal",
+      "hepatic_function": "B",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "MEROPENEM_500",
+      "name": "美罗培南",
+      "atc_code": "J01DH02",
+      "category": "antimicrobial",
+      "severity": "critical",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0025",
+    "patient_hash": "p_0019aabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "TACRO_1",
+    "dose": {
+      "value": 1638.84,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-25T04:48:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0019aabbccddeeff",
+      "age": 63,
+      "weight_kg": 58.31,
+      "height_cm": 168,
+      "serum_creatinine_mg_dl": 1.29,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "TACRO_1",
+      "name": "他克莫司",
+      "atc_code": "L04AD02",
+      "category": "immunosuppressant",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0026",
+    "patient_hash": "p_001aaabbccddeeff",
+    "department": "PEDIATRICS",
+    "drug_code": "CEFTRIAX_1G",
+    "dose": {
+      "value": 1299.95,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-26T05:55:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_001aaabbccddeeff",
+      "age": 50,
+      "weight_kg": 72.71,
+      "height_cm": 169,
+      "serum_creatinine_mg_dl": 1.37,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CEFTRIAX_1G",
+      "name": "头孢曲松钠",
+      "atc_code": "J01DD04",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0027",
+    "patient_hash": "p_001baabbccddeeff",
+    "department": "NEPHROLOGY",
+    "drug_code": "METHYL_4",
+    "dose": {
+      "value": 1748.7,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-27T06:02:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_001baabbccddeeff",
+      "age": 33,
+      "weight_kg": 88.99,
+      "height_cm": 164,
+      "serum_creatinine_mg_dl": 0.87,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "METHYL_4",
+      "name": "甲泼尼龙",
+      "atc_code": "H02AB04",
+      "category": "hormonal",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0028",
+    "patient_hash": "p_001caabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "METHYL_4",
+    "dose": {
+      "value": 1708.79,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-28T07:09:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_001caabbccddeeff",
+      "age": 41,
+      "weight_kg": 58.74,
+      "height_cm": 172,
+      "serum_creatinine_mg_dl": 1.22,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "METHYL_4",
+      "name": "甲泼尼龙",
+      "atc_code": "H02AB04",
+      "category": "hormonal",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0029",
+    "patient_hash": "p_001daabbccddeeff",
+    "department": "ONCOLOGY",
+    "drug_code": "CISPLATIN_50",
+    "dose": {
+      "value": 1462.82,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-01T08:16:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_001daabbccddeeff",
+      "age": 60,
+      "weight_kg": 89.66,
+      "height_cm": 174,
+      "serum_creatinine_mg_dl": 0.94,
+      "renal_function": "normal",
+      "hepatic_function": "C",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CISPLATIN_50",
+      "name": "顺铂注射液",
+      "atc_code": "L01XA01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0030",
+    "patient_hash": "p_001eaabbccddeeff",
+    "department": "ICU",
+    "drug_code": "AMLODIP_5",
+    "dose": {
+      "value": 613.51,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-02T09:23:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_001eaabbccddeeff",
+      "age": 23,
+      "weight_kg": 63.77,
+      "height_cm": 179,
+      "serum_creatinine_mg_dl": 1.27,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": true,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "AMLODIP_5",
+      "name": "苯磺酸氨氯地平",
+      "atc_code": "C08CA01",
+      "category": "cardiovascular",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0031",
+    "patient_hash": "p_001faabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "IOHEXOL_100",
+    "dose": {
+      "value": 629.59,
+      "unit": "ml",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-03T00:30:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_001faabbccddeeff",
+      "age": 61,
+      "weight_kg": 89.41,
+      "height_cm": 162,
+      "serum_creatinine_mg_dl": 0.68,
+      "renal_function": "mild",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "IOHEXOL_100",
+      "name": "碘海醇注射液",
+      "atc_code": "V08AB02",
+      "category": "contrast_media",
+      "severity": "high",
+      "dose_unit": "ml"
+    }
+  },
+  {
+    "id": "ORD_0032",
+    "patient_hash": "p_0020aabbccddeeff",
+    "department": "ONCOLOGY",
+    "drug_code": "METRONID_500",
+    "dose": {
+      "value": 163,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-04T01:37:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0020aabbccddeeff",
+      "age": 46,
+      "weight_kg": 50.45,
+      "height_cm": 178,
+      "serum_creatinine_mg_dl": 1.15,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "METRONID_500",
+      "name": "甲硝唑",
+      "atc_code": "J01XD01",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0033",
+    "patient_hash": "p_0021aabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "IBUPROFEN_400",
+    "dose": {
+      "value": 488.43,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-05T02:44:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0021aabbccddeeff",
+      "age": 45,
+      "weight_kg": 87,
+      "height_cm": 162,
+      "serum_creatinine_mg_dl": 1.12,
+      "renal_function": "esrd",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "IBUPROFEN_400",
+      "name": "布洛芬缓释片",
+      "atc_code": "M01AE01",
+      "category": "analgesic_antipyretic",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0034",
+    "patient_hash": "p_0022aabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "LACTUL_100",
+    "dose": {
+      "value": 376.45,
+      "unit": "ml",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-06T03:51:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0022aabbccddeeff",
+      "age": 55,
+      "weight_kg": 66.58,
+      "height_cm": 181,
+      "serum_creatinine_mg_dl": 1.23,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "LACTUL_100",
+      "name": "乳果糖口服液",
+      "atc_code": "A06AD11",
+      "category": "gastrointestinal",
+      "severity": "low",
+      "dose_unit": "ml"
+    }
+  },
+  {
+    "id": "ORD_0035",
+    "patient_hash": "p_0023aabbccddeeff",
+    "department": "INFECTIOUS",
+    "drug_code": "CISPLATIN_50",
+    "dose": {
+      "value": 1091.34,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-07T04:58:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0023aabbccddeeff",
+      "age": 29,
+      "weight_kg": 51.75,
+      "height_cm": 173,
+      "serum_creatinine_mg_dl": 1.08,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CISPLATIN_50",
+      "name": "顺铂注射液",
+      "atc_code": "L01XA01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0036",
+    "patient_hash": "p_0024aabbccddeeff",
+    "department": "INFECTIOUS",
+    "drug_code": "PACLITAX_300",
+    "dose": {
+      "value": 1739.27,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-08T05:05:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0024aabbccddeeff",
+      "age": 50,
+      "weight_kg": 47.35,
+      "height_cm": 161,
+      "serum_creatinine_mg_dl": 1.17,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PACLITAX_300",
+      "name": "紫杉醇",
+      "atc_code": "L01CD01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0037",
+    "patient_hash": "p_0025aabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "ATORVA_20",
+    "dose": {
+      "value": 1066.53,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-09T06:12:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0025aabbccddeeff",
+      "age": 27,
+      "weight_kg": 87.62,
+      "height_cm": 153,
+      "serum_creatinine_mg_dl": 0.71,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "ATORVA_20",
+      "name": "阿托伐他汀",
+      "atc_code": "C10AA05",
+      "category": "cardiovascular",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0038",
+    "patient_hash": "p_0026aabbccddeeff",
+    "department": "PEDIATRICS",
+    "drug_code": "DOXOR_10",
+    "dose": {
+      "value": 1021.84,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-10T07:19:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0026aabbccddeeff",
+      "age": 64,
+      "weight_kg": 86.46,
+      "height_cm": 162,
+      "serum_creatinine_mg_dl": 0.76,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "DOXOR_10",
+      "name": "多柔比星",
+      "atc_code": "L01DB01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0039",
+    "patient_hash": "p_0027aabbccddeeff",
+    "department": "PEDIATRICS",
+    "drug_code": "METRONID_500",
+    "dose": {
+      "value": 1550.06,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-11T08:26:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0027aabbccddeeff",
+      "age": 35,
+      "weight_kg": 66.3,
+      "height_cm": 159,
+      "serum_creatinine_mg_dl": 1,
+      "renal_function": "severe",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "METRONID_500",
+      "name": "甲硝唑",
+      "atc_code": "J01XD01",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0040",
+    "patient_hash": "p_0028aabbccddeeff",
+    "department": "NEPHROLOGY",
+    "drug_code": "PREDNIS_5",
+    "dose": {
+      "value": 1445.74,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-12T09:33:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0028aabbccddeeff",
+      "age": 44,
+      "weight_kg": 69.08,
+      "height_cm": 168,
+      "serum_creatinine_mg_dl": 0.98,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": true,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PREDNIS_5",
+      "name": "泼尼松",
+      "atc_code": "H02AB07",
+      "category": "hormonal",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0041",
+    "patient_hash": "p_0029aabbccddeeff",
+    "department": "INFECTIOUS",
+    "drug_code": "CEF_OPERAZONE",
+    "dose": {
+      "value": 1178.13,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-13T00:40:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0029aabbccddeeff",
+      "age": 52,
+      "weight_kg": 91.56,
+      "height_cm": 160,
+      "serum_creatinine_mg_dl": 1.09,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": true,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CEF_OPERAZONE",
+      "name": "头孢哌酮钠舒巴坦钠",
+      "atc_code": "J01DD62",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0042",
+    "patient_hash": "p_002aaabbccddeeff",
+    "department": "PEDIATRICS",
+    "drug_code": "METOPROLOL_50",
+    "dose": {
+      "value": 1829.94,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-14T01:47:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_002aaabbccddeeff",
+      "age": 23,
+      "weight_kg": 80.74,
+      "height_cm": 171,
+      "serum_creatinine_mg_dl": 1.36,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": true,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "METOPROLOL_50",
+      "name": "酒石酸美托洛尔",
+      "atc_code": "C07AB02",
+      "category": "cardiovascular",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0043",
+    "patient_hash": "p_002baabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "MEROPENEM_500",
+    "dose": {
+      "value": 1937.53,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-15T02:54:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_002baabbccddeeff",
+      "age": 50,
+      "weight_kg": 75.51,
+      "height_cm": 180,
+      "serum_creatinine_mg_dl": 1.13,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "MEROPENEM_500",
+      "name": "美罗培南",
+      "atc_code": "J01DH02",
+      "category": "antimicrobial",
+      "severity": "critical",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0044",
+    "patient_hash": "p_002caabbccddeeff",
+    "department": "CARDIOLOGY",
+    "drug_code": "TACRO_1",
+    "dose": {
+      "value": 722.5,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-16T03:01:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_002caabbccddeeff",
+      "age": 22,
+      "weight_kg": 94.65,
+      "height_cm": 151,
+      "serum_creatinine_mg_dl": 0.99,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "TACRO_1",
+      "name": "他克莫司",
+      "atc_code": "L04AD02",
+      "category": "immunosuppressant",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0045",
+    "patient_hash": "p_002daabbccddeeff",
+    "department": "PEDIATRICS",
+    "drug_code": "MYCOPHEN_500",
+    "dose": {
+      "value": 811.12,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-17T04:08:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_002daabbccddeeff",
+      "age": 30,
+      "weight_kg": 52.81,
+      "height_cm": 163,
+      "serum_creatinine_mg_dl": 1.18,
+      "renal_function": "moderate",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "MYCOPHEN_500",
+      "name": "吗替麦考酚酯",
+      "atc_code": "L04AA06",
+      "category": "immunosuppressant",
+      "severity": "high",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0046",
+    "patient_hash": "p_002eaabbccddeeff",
+    "department": "CARDIOLOGY",
+    "drug_code": "PREDNIS_5",
+    "dose": {
+      "value": 987.13,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-18T05:15:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_002eaabbccddeeff",
+      "age": 53,
+      "weight_kg": 45.8,
+      "height_cm": 174,
+      "serum_creatinine_mg_dl": 1.3,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PREDNIS_5",
+      "name": "泼尼松",
+      "atc_code": "H02AB07",
+      "category": "hormonal",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0047",
+    "patient_hash": "p_002faabbccddeeff",
+    "department": "NEPHROLOGY",
+    "drug_code": "PARACET_500",
+    "dose": {
+      "value": 1611.38,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-19T06:22:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_002faabbccddeeff",
+      "age": 40,
+      "weight_kg": 71.47,
+      "height_cm": 185,
+      "serum_creatinine_mg_dl": 0.74,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PARACET_500",
+      "name": "对乙酰氨基酚",
+      "atc_code": "N02BE01",
+      "category": "analgesic_antipyretic",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0048",
+    "patient_hash": "p_0030aabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "ATORVA_20",
+    "dose": {
+      "value": 1138.52,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-20T07:29:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0030aabbccddeeff",
+      "age": 46,
+      "weight_kg": 53.45,
+      "height_cm": 185,
+      "serum_creatinine_mg_dl": 0.75,
+      "renal_function": "mild",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "ATORVA_20",
+      "name": "阿托伐他汀",
+      "atc_code": "C10AA05",
+      "category": "cardiovascular",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0049",
+    "patient_hash": "p_0031aabbccddeeff",
+    "department": "NEPHROLOGY",
+    "drug_code": "DOXOR_10",
+    "dose": {
+      "value": 1304.66,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-21T08:36:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0031aabbccddeeff",
+      "age": 20,
+      "weight_kg": 49.78,
+      "height_cm": 182,
+      "serum_creatinine_mg_dl": 0.6,
+      "renal_function": "severe",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "DOXOR_10",
+      "name": "多柔比星",
+      "atc_code": "L01DB01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0050",
+    "patient_hash": "p_0032aabbccddeeff",
+    "department": "CARDIOLOGY",
+    "drug_code": "METRONID_500",
+    "dose": {
+      "value": 1716.95,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-22T09:43:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0032aabbccddeeff",
+      "age": 28,
+      "weight_kg": 82.13,
+      "height_cm": 173,
+      "serum_creatinine_mg_dl": 0.64,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": true,
+      "trimester": 1,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "METRONID_500",
+      "name": "甲硝唑",
+      "atc_code": "J01XD01",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0051",
+    "patient_hash": "p_0033aabbccddeeff",
+    "department": "PEDIATRICS",
+    "drug_code": "PACLITAX_300",
+    "dose": {
+      "value": 1892.3,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-23T00:50:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0033aabbccddeeff",
+      "age": 46,
+      "weight_kg": 54.73,
+      "height_cm": 154,
+      "serum_creatinine_mg_dl": 1.17,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PACLITAX_300",
+      "name": "紫杉醇",
+      "atc_code": "L01CD01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0052",
+    "patient_hash": "p_0034aabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "ASPIRIN_100",
+    "dose": {
+      "value": 543.27,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-24T01:57:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0034aabbccddeeff",
+      "age": 64,
+      "weight_kg": 89.56,
+      "height_cm": 174,
+      "serum_creatinine_mg_dl": 0.87,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "ASPIRIN_100",
+      "name": "阿司匹林肠溶片",
+      "atc_code": "B01AC06",
+      "category": "cardiovascular",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0053",
+    "patient_hash": "p_0035aabbccddeeff",
+    "department": "OBSTETRICS",
+    "drug_code": "VANCO_1G",
+    "dose": {
+      "value": 525.38,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-25T02:04:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0035aabbccddeeff",
+      "age": 64,
+      "weight_kg": 46.06,
+      "height_cm": 173,
+      "serum_creatinine_mg_dl": 1.08,
+      "renal_function": "mild",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "VANCO_1G",
+      "name": "万古霉素",
+      "atc_code": "J01XA01",
+      "category": "antimicrobial",
+      "severity": "critical",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0054",
+    "patient_hash": "p_0036aabbccddeeff",
+    "department": "OBSTETRICS",
+    "drug_code": "INSULIN_REG",
+    "dose": {
+      "value": 947.32,
+      "unit": "iu",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-26T03:11:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0036aabbccddeeff",
+      "age": 28,
+      "weight_kg": 59.39,
+      "height_cm": 183,
+      "serum_creatinine_mg_dl": 1.1,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "INSULIN_REG",
+      "name": "正规胰岛素",
+      "atc_code": "A10AB01",
+      "category": "hormonal",
+      "severity": "critical",
+      "dose_unit": "iu"
+    }
+  },
+  {
+    "id": "ORD_0055",
+    "patient_hash": "p_0037aabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "MEROPENEM_500",
+    "dose": {
+      "value": 1217.33,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-27T04:18:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0037aabbccddeeff",
+      "age": 43,
+      "weight_kg": 89.43,
+      "height_cm": 171,
+      "serum_creatinine_mg_dl": 1.28,
+      "renal_function": "mild",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "MEROPENEM_500",
+      "name": "美罗培南",
+      "atc_code": "J01DH02",
+      "category": "antimicrobial",
+      "severity": "critical",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0056",
+    "patient_hash": "p_0038aabbccddeeff",
+    "department": "INFECTIOUS",
+    "drug_code": "PREDNIS_5",
+    "dose": {
+      "value": 181.7,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-28T05:25:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0038aabbccddeeff",
+      "age": 18,
+      "weight_kg": 80.5,
+      "height_cm": 163,
+      "serum_creatinine_mg_dl": 0.86,
+      "renal_function": "moderate",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PREDNIS_5",
+      "name": "泼尼松",
+      "atc_code": "H02AB07",
+      "category": "hormonal",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0057",
+    "patient_hash": "p_0039aabbccddeeff",
+    "department": "ONCOLOGY",
+    "drug_code": "VANCO_1G",
+    "dose": {
+      "value": 988.84,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-01T06:32:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0039aabbccddeeff",
+      "age": 70,
+      "weight_kg": 58.94,
+      "height_cm": 172,
+      "serum_creatinine_mg_dl": 0.87,
+      "renal_function": "severe",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "VANCO_1G",
+      "name": "万古霉素",
+      "atc_code": "J01XA01",
+      "category": "antimicrobial",
+      "severity": "critical",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0058",
+    "patient_hash": "p_003aaabbccddeeff",
+    "department": "ICU",
+    "drug_code": "TACRO_1",
+    "dose": {
+      "value": 1528.9,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-02T07:39:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_003aaabbccddeeff",
+      "age": 60,
+      "weight_kg": 87.92,
+      "height_cm": 184,
+      "serum_creatinine_mg_dl": 0.97,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "TACRO_1",
+      "name": "他克莫司",
+      "atc_code": "L04AD02",
+      "category": "immunosuppressant",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0059",
+    "patient_hash": "p_003baabbccddeeff",
+    "department": "PEDIATRICS",
+    "drug_code": "INSULIN_REG",
+    "dose": {
+      "value": 1093.2,
+      "unit": "iu",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-03T08:46:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_003baabbccddeeff",
+      "age": 61,
+      "weight_kg": 73.67,
+      "height_cm": 156,
+      "serum_creatinine_mg_dl": 0.63,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "INSULIN_REG",
+      "name": "正规胰岛素",
+      "atc_code": "A10AB01",
+      "category": "hormonal",
+      "severity": "critical",
+      "dose_unit": "iu"
+    }
+  },
+  {
+    "id": "ORD_0060",
+    "patient_hash": "p_003caabbccddeeff",
+    "department": "CARDIOLOGY",
+    "drug_code": "PACLITAX_300",
+    "dose": {
+      "value": 1436.22,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-04T09:53:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_003caabbccddeeff",
+      "age": 43,
+      "weight_kg": 90.04,
+      "height_cm": 181,
+      "serum_creatinine_mg_dl": 0.67,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PACLITAX_300",
+      "name": "紫杉醇",
+      "atc_code": "L01CD01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0061",
+    "patient_hash": "p_003daabbccddeeff",
+    "department": "PEDIATRICS",
+    "drug_code": "CISPLATIN_50",
+    "dose": {
+      "value": 1081.74,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-05T00:00:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_003daabbccddeeff",
+      "age": 34,
+      "weight_kg": 77.25,
+      "height_cm": 181,
+      "serum_creatinine_mg_dl": 1.31,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CISPLATIN_50",
+      "name": "顺铂注射液",
+      "atc_code": "L01XA01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0062",
+    "patient_hash": "p_003eaabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "IOHEXOL_100",
+    "dose": {
+      "value": 1101.3,
+      "unit": "ml",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-06T01:07:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_003eaabbccddeeff",
+      "age": 28,
+      "weight_kg": 66.45,
+      "height_cm": 151,
+      "serum_creatinine_mg_dl": 0.72,
+      "renal_function": "moderate",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "IOHEXOL_100",
+      "name": "碘海醇注射液",
+      "atc_code": "V08AB02",
+      "category": "contrast_media",
+      "severity": "high",
+      "dose_unit": "ml"
+    }
+  },
+  {
+    "id": "ORD_0063",
+    "patient_hash": "p_003faabbccddeeff",
+    "department": "OBSTETRICS",
+    "drug_code": "ATORVA_20",
+    "dose": {
+      "value": 1704.41,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-07T02:14:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_003faabbccddeeff",
+      "age": 39,
+      "weight_kg": 62.43,
+      "height_cm": 176,
+      "serum_creatinine_mg_dl": 0.83,
+      "renal_function": "mild",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "ATORVA_20",
+      "name": "阿托伐他汀",
+      "atc_code": "C10AA05",
+      "category": "cardiovascular",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0064",
+    "patient_hash": "p_0040aabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "CYCLO_500",
+    "dose": {
+      "value": 1701.2,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-08T03:21:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0040aabbccddeeff",
+      "age": 58,
+      "weight_kg": 73.76,
+      "height_cm": 152,
+      "serum_creatinine_mg_dl": 1.1,
+      "renal_function": "normal",
+      "hepatic_function": "B",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CYCLO_500",
+      "name": "环磷酰胺",
+      "atc_code": "L01AA01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0065",
+    "patient_hash": "p_0041aabbccddeeff",
+    "department": "CARDIOLOGY",
+    "drug_code": "LEVOFLOX_500",
+    "dose": {
+      "value": 1928.4,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-09T04:28:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0041aabbccddeeff",
+      "age": 19,
+      "weight_kg": 64.74,
+      "height_cm": 151,
+      "serum_creatinine_mg_dl": 0.91,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": true,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "LEVOFLOX_500",
+      "name": "左氧氟沙星",
+      "atc_code": "J01MA12",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0066",
+    "patient_hash": "p_0042aabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "OMEPRAZ_20",
+    "dose": {
+      "value": 1067.17,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-10T05:35:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0042aabbccddeeff",
+      "age": 51,
+      "weight_kg": 84.64,
+      "height_cm": 185,
+      "serum_creatinine_mg_dl": 1.28,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "OMEPRAZ_20",
+      "name": "奥美拉唑肠溶胶囊",
+      "atc_code": "A02BC01",
+      "category": "gastrointestinal",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0067",
+    "patient_hash": "p_0043aabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "TACRO_1",
+    "dose": {
+      "value": 272.5,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-11T06:42:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0043aabbccddeeff",
+      "age": 61,
+      "weight_kg": 91.6,
+      "height_cm": 158,
+      "serum_creatinine_mg_dl": 0.71,
+      "renal_function": "esrd",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "TACRO_1",
+      "name": "他克莫司",
+      "atc_code": "L04AD02",
+      "category": "immunosuppressant",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0068",
+    "patient_hash": "p_0044aabbccddeeff",
+    "department": "INFECTIOUS",
+    "drug_code": "PREDNIS_5",
+    "dose": {
+      "value": 1157.87,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-12T07:49:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0044aabbccddeeff",
+      "age": 58,
+      "weight_kg": 56.32,
+      "height_cm": 168,
+      "serum_creatinine_mg_dl": 0.9,
+      "renal_function": "moderate",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PREDNIS_5",
+      "name": "泼尼松",
+      "atc_code": "H02AB07",
+      "category": "hormonal",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0069",
+    "patient_hash": "p_0045aabbccddeeff",
+    "department": "ICU",
+    "drug_code": "LEVOFLOX_500",
+    "dose": {
+      "value": 636.42,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-13T08:56:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0045aabbccddeeff",
+      "age": 62,
+      "weight_kg": 61.85,
+      "height_cm": 184,
+      "serum_creatinine_mg_dl": 1.36,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "LEVOFLOX_500",
+      "name": "左氧氟沙星",
+      "atc_code": "J01MA12",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0070",
+    "patient_hash": "p_0046aabbccddeeff",
+    "department": "INFECTIOUS",
+    "drug_code": "CIPRO_500",
+    "dose": {
+      "value": 1635.51,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-14T09:03:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0046aabbccddeeff",
+      "age": 49,
+      "weight_kg": 74.53,
+      "height_cm": 152,
+      "serum_creatinine_mg_dl": 1.31,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CIPRO_500",
+      "name": "环丙沙星片",
+      "atc_code": "J01MA02",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0071",
+    "patient_hash": "p_0047aabbccddeeff",
+    "department": "PEDIATRICS",
+    "drug_code": "ATORVA_20",
+    "dose": {
+      "value": 870.09,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-15T00:10:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0047aabbccddeeff",
+      "age": 65,
+      "weight_kg": 56.55,
+      "height_cm": 171,
+      "serum_creatinine_mg_dl": 1.09,
+      "renal_function": "severe",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "ATORVA_20",
+      "name": "阿托伐他汀",
+      "atc_code": "C10AA05",
+      "category": "cardiovascular",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0072",
+    "patient_hash": "p_0048aabbccddeeff",
+    "department": "PEDIATRICS",
+    "drug_code": "IBUPROFEN_400",
+    "dose": {
+      "value": 379.03,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-16T01:17:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0048aabbccddeeff",
+      "age": 47,
+      "weight_kg": 77.48,
+      "height_cm": 173,
+      "serum_creatinine_mg_dl": 1.3,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "IBUPROFEN_400",
+      "name": "布洛芬缓释片",
+      "atc_code": "M01AE01",
+      "category": "analgesic_antipyretic",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0073",
+    "patient_hash": "p_0049aabbccddeeff",
+    "department": "INFECTIOUS",
+    "drug_code": "ATORVA_20",
+    "dose": {
+      "value": 1744.54,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-17T02:24:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0049aabbccddeeff",
+      "age": 64,
+      "weight_kg": 91.1,
+      "height_cm": 165,
+      "serum_creatinine_mg_dl": 1.34,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "ATORVA_20",
+      "name": "阿托伐他汀",
+      "atc_code": "C10AA05",
+      "category": "cardiovascular",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0074",
+    "patient_hash": "p_004aaabbccddeeff",
+    "department": "PEDIATRICS",
+    "drug_code": "PEN_G",
+    "dose": {
+      "value": 663.83,
+      "unit": "iu",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-18T03:31:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_004aaabbccddeeff",
+      "age": 52,
+      "weight_kg": 62.77,
+      "height_cm": 184,
+      "serum_creatinine_mg_dl": 0.65,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PEN_G",
+      "name": "青霉素 G",
+      "atc_code": "J01CE01",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "iu"
+    }
+  },
+  {
+    "id": "ORD_0075",
+    "patient_hash": "p_004baabbccddeeff",
+    "department": "OBSTETRICS",
+    "drug_code": "PEN_G",
+    "dose": {
+      "value": 1144.11,
+      "unit": "iu",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-19T04:38:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_004baabbccddeeff",
+      "age": 19,
+      "weight_kg": 80.46,
+      "height_cm": 155,
+      "serum_creatinine_mg_dl": 0.81,
+      "renal_function": "esrd",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PEN_G",
+      "name": "青霉素 G",
+      "atc_code": "J01CE01",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "iu"
+    }
+  },
+  {
+    "id": "ORD_0076",
+    "patient_hash": "p_004caabbccddeeff",
+    "department": "OBSTETRICS",
+    "drug_code": "ATORVA_20",
+    "dose": {
+      "value": 1236.89,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-20T05:45:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_004caabbccddeeff",
+      "age": 32,
+      "weight_kg": 84.09,
+      "height_cm": 181,
+      "serum_creatinine_mg_dl": 1.19,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "ATORVA_20",
+      "name": "阿托伐他汀",
+      "atc_code": "C10AA05",
+      "category": "cardiovascular",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0077",
+    "patient_hash": "p_004daabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "CYCLO_500",
+    "dose": {
+      "value": 1978.13,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-21T06:52:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_004daabbccddeeff",
+      "age": 32,
+      "weight_kg": 78.98,
+      "height_cm": 162,
+      "serum_creatinine_mg_dl": 0.75,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CYCLO_500",
+      "name": "环磷酰胺",
+      "atc_code": "L01AA01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0078",
+    "patient_hash": "p_004eaabbccddeeff",
+    "department": "ICU",
+    "drug_code": "METRONID_500",
+    "dose": {
+      "value": 346.44,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-22T07:59:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_004eaabbccddeeff",
+      "age": 28,
+      "weight_kg": 87.75,
+      "height_cm": 159,
+      "serum_creatinine_mg_dl": 0.65,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": true,
+      "trimester": 1,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "METRONID_500",
+      "name": "甲硝唑",
+      "atc_code": "J01XD01",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0079",
+    "patient_hash": "p_004faabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "IOHEXOL_100",
+    "dose": {
+      "value": 1666.81,
+      "unit": "ml",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-23T08:06:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_004faabbccddeeff",
+      "age": 36,
+      "weight_kg": 93.45,
+      "height_cm": 167,
+      "serum_creatinine_mg_dl": 1.17,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "IOHEXOL_100",
+      "name": "碘海醇注射液",
+      "atc_code": "V08AB02",
+      "category": "contrast_media",
+      "severity": "high",
+      "dose_unit": "ml"
+    }
+  },
+  {
+    "id": "ORD_0080",
+    "patient_hash": "p_0050aabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "IBUPROFEN_400",
+    "dose": {
+      "value": 1795.93,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-24T09:13:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0050aabbccddeeff",
+      "age": 54,
+      "weight_kg": 89.55,
+      "height_cm": 167,
+      "serum_creatinine_mg_dl": 0.8,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "IBUPROFEN_400",
+      "name": "布洛芬缓释片",
+      "atc_code": "M01AE01",
+      "category": "analgesic_antipyretic",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0081",
+    "patient_hash": "p_0051aabbccddeeff",
+    "department": "INFECTIOUS",
+    "drug_code": "LACTUL_100",
+    "dose": {
+      "value": 1686.71,
+      "unit": "ml",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-25T00:20:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0051aabbccddeeff",
+      "age": 61,
+      "weight_kg": 65.37,
+      "height_cm": 184,
+      "serum_creatinine_mg_dl": 1.26,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "LACTUL_100",
+      "name": "乳果糖口服液",
+      "atc_code": "A06AD11",
+      "category": "gastrointestinal",
+      "severity": "low",
+      "dose_unit": "ml"
+    }
+  },
+  {
+    "id": "ORD_0082",
+    "patient_hash": "p_0052aabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "METRONID_500",
+    "dose": {
+      "value": 1924.98,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-26T01:27:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0052aabbccddeeff",
+      "age": 45,
+      "weight_kg": 88.3,
+      "height_cm": 164,
+      "serum_creatinine_mg_dl": 0.89,
+      "renal_function": "mild",
+      "hepatic_function": "B",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "METRONID_500",
+      "name": "甲硝唑",
+      "atc_code": "J01XD01",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0083",
+    "patient_hash": "p_0053aabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "PACLITAX_300",
+    "dose": {
+      "value": 494.24,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-27T02:34:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0053aabbccddeeff",
+      "age": 60,
+      "weight_kg": 59.31,
+      "height_cm": 160,
+      "serum_creatinine_mg_dl": 1.4,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PACLITAX_300",
+      "name": "紫杉醇",
+      "atc_code": "L01CD01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0084",
+    "patient_hash": "p_0054aabbccddeeff",
+    "department": "NEPHROLOGY",
+    "drug_code": "LEVOFLOX_500",
+    "dose": {
+      "value": 1029.41,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-28T03:41:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0054aabbccddeeff",
+      "age": 36,
+      "weight_kg": 82.69,
+      "height_cm": 156,
+      "serum_creatinine_mg_dl": 1.06,
+      "renal_function": "mild",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "LEVOFLOX_500",
+      "name": "左氧氟沙星",
+      "atc_code": "J01MA12",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0085",
+    "patient_hash": "p_0055aabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "PEN_G",
+    "dose": {
+      "value": 1759.81,
+      "unit": "iu",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-01T04:48:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0055aabbccddeeff",
+      "age": 45,
+      "weight_kg": 85.52,
+      "height_cm": 172,
+      "serum_creatinine_mg_dl": 0.71,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [
+        {
+          "drug_code": "PEN_G",
+          "atc_prefix": "J01C",
+          "reaction": "皮疹"
+        }
+      ],
+      "history": []
+    },
+    "drug": {
+      "code": "PEN_G",
+      "name": "青霉素 G",
+      "atc_code": "J01CE01",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "iu"
+    }
+  },
+  {
+    "id": "ORD_0086",
+    "patient_hash": "p_0056aabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "CIPRO_500",
+    "dose": {
+      "value": 1164.55,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-02T05:55:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0056aabbccddeeff",
+      "age": 19,
+      "weight_kg": 69.95,
+      "height_cm": 152,
+      "serum_creatinine_mg_dl": 1.23,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CIPRO_500",
+      "name": "环丙沙星片",
+      "atc_code": "J01MA02",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0087",
+    "patient_hash": "p_0057aabbccddeeff",
+    "department": "NEPHROLOGY",
+    "drug_code": "AMLODIP_5",
+    "dose": {
+      "value": 1632.49,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-03T06:02:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0057aabbccddeeff",
+      "age": 18,
+      "weight_kg": 86.29,
+      "height_cm": 178,
+      "serum_creatinine_mg_dl": 1.02,
+      "renal_function": "mild",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "AMLODIP_5",
+      "name": "苯磺酸氨氯地平",
+      "atc_code": "C08CA01",
+      "category": "cardiovascular",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0088",
+    "patient_hash": "p_0058aabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "ATORVA_20",
+    "dose": {
+      "value": 1723.38,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-04T07:09:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0058aabbccddeeff",
+      "age": 53,
+      "weight_kg": 81.67,
+      "height_cm": 184,
+      "serum_creatinine_mg_dl": 0.99,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "ATORVA_20",
+      "name": "阿托伐他汀",
+      "atc_code": "C10AA05",
+      "category": "cardiovascular",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0089",
+    "patient_hash": "p_0059aabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "IBUPROFEN_400",
+    "dose": {
+      "value": 1611.43,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-05T08:16:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0059aabbccddeeff",
+      "age": 47,
+      "weight_kg": 58.89,
+      "height_cm": 184,
+      "serum_creatinine_mg_dl": 1.37,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "IBUPROFEN_400",
+      "name": "布洛芬缓释片",
+      "atc_code": "M01AE01",
+      "category": "analgesic_antipyretic",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0090",
+    "patient_hash": "p_005aaabbccddeeff",
+    "department": "OBSTETRICS",
+    "drug_code": "CIPRO_500",
+    "dose": {
+      "value": 1241.63,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-06T09:23:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_005aaabbccddeeff",
+      "age": 65,
+      "weight_kg": 83.03,
+      "height_cm": 176,
+      "serum_creatinine_mg_dl": 1.25,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CIPRO_500",
+      "name": "环丙沙星片",
+      "atc_code": "J01MA02",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0091",
+    "patient_hash": "p_005baabbccddeeff",
+    "department": "OBSTETRICS",
+    "drug_code": "WARF_3",
+    "dose": {
+      "value": 665.31,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-07T00:30:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_005baabbccddeeff",
+      "age": 35,
+      "weight_kg": 55.01,
+      "height_cm": 176,
+      "serum_creatinine_mg_dl": 0.77,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "WARF_3",
+      "name": "华法林",
+      "atc_code": "B01AA03",
+      "category": "cardiovascular",
+      "severity": "high",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0092",
+    "patient_hash": "p_005caabbccddeeff",
+    "department": "INFECTIOUS",
+    "drug_code": "PACLITAX_300",
+    "dose": {
+      "value": 730.77,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-08T01:37:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_005caabbccddeeff",
+      "age": 50,
+      "weight_kg": 62.17,
+      "height_cm": 161,
+      "serum_creatinine_mg_dl": 1.32,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PACLITAX_300",
+      "name": "紫杉醇",
+      "atc_code": "L01CD01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0093",
+    "patient_hash": "p_005daabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "MEROPENEM_500",
+    "dose": {
+      "value": 531.23,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-09T02:44:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_005daabbccddeeff",
+      "age": 56,
+      "weight_kg": 86.88,
+      "height_cm": 175,
+      "serum_creatinine_mg_dl": 1.18,
+      "renal_function": "mild",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "MEROPENEM_500",
+      "name": "美罗培南",
+      "atc_code": "J01DH02",
+      "category": "antimicrobial",
+      "severity": "critical",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0094",
+    "patient_hash": "p_005eaabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "INSULIN_REG",
+    "dose": {
+      "value": 1785.66,
+      "unit": "iu",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-10T03:51:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_005eaabbccddeeff",
+      "age": 34,
+      "weight_kg": 90.38,
+      "height_cm": 184,
+      "serum_creatinine_mg_dl": 1.17,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "INSULIN_REG",
+      "name": "正规胰岛素",
+      "atc_code": "A10AB01",
+      "category": "hormonal",
+      "severity": "critical",
+      "dose_unit": "iu"
+    }
+  },
+  {
+    "id": "ORD_0095",
+    "patient_hash": "p_005faabbccddeeff",
+    "department": "NEPHROLOGY",
+    "drug_code": "ASPIRIN_100",
+    "dose": {
+      "value": 165.28,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-11T04:58:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_005faabbccddeeff",
+      "age": 47,
+      "weight_kg": 64.32,
+      "height_cm": 154,
+      "serum_creatinine_mg_dl": 1.1,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "ASPIRIN_100",
+      "name": "阿司匹林肠溶片",
+      "atc_code": "B01AC06",
+      "category": "cardiovascular",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0096",
+    "patient_hash": "p_0060aabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "MEROPENEM_500",
+    "dose": {
+      "value": 997.99,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-12T05:05:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0060aabbccddeeff",
+      "age": 37,
+      "weight_kg": 69.86,
+      "height_cm": 161,
+      "serum_creatinine_mg_dl": 1,
+      "renal_function": "mild",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "MEROPENEM_500",
+      "name": "美罗培南",
+      "atc_code": "J01DH02",
+      "category": "antimicrobial",
+      "severity": "critical",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0097",
+    "patient_hash": "p_0061aabbccddeeff",
+    "department": "CARDIOLOGY",
+    "drug_code": "METOPROLOL_50",
+    "dose": {
+      "value": 719.92,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-13T06:12:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0061aabbccddeeff",
+      "age": 60,
+      "weight_kg": 70.54,
+      "height_cm": 173,
+      "serum_creatinine_mg_dl": 0.69,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "METOPROLOL_50",
+      "name": "酒石酸美托洛尔",
+      "atc_code": "C07AB02",
+      "category": "cardiovascular",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0098",
+    "patient_hash": "p_0062aabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "LEVOFLOX_500",
+    "dose": {
+      "value": 145.5,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-14T07:19:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0062aabbccddeeff",
+      "age": 34,
+      "weight_kg": 71.16,
+      "height_cm": 166,
+      "serum_creatinine_mg_dl": 0.66,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "LEVOFLOX_500",
+      "name": "左氧氟沙星",
+      "atc_code": "J01MA12",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0099",
+    "patient_hash": "p_0063aabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "WARF_3",
+    "dose": {
+      "value": 477.58,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-15T08:26:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0063aabbccddeeff",
+      "age": 32,
+      "weight_kg": 76.5,
+      "height_cm": 164,
+      "serum_creatinine_mg_dl": 1.11,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": true,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "WARF_3",
+      "name": "华法林",
+      "atc_code": "B01AA03",
+      "category": "cardiovascular",
+      "severity": "high",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0100",
+    "patient_hash": "p_0064aabbccddeeff",
+    "department": "NEPHROLOGY",
+    "drug_code": "METHYL_4",
+    "dose": {
+      "value": 975.02,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-16T09:33:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0064aabbccddeeff",
+      "age": 34,
+      "weight_kg": 77.83,
+      "height_cm": 170,
+      "serum_creatinine_mg_dl": 0.8,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "METHYL_4",
+      "name": "甲泼尼龙",
+      "atc_code": "H02AB04",
+      "category": "hormonal",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0101",
+    "patient_hash": "p_0065aabbccddeeff",
+    "department": "PEDIATRICS",
+    "drug_code": "VANCO_1G",
+    "dose": {
+      "value": 969.33,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-17T00:40:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0065aabbccddeeff",
+      "age": 35,
+      "weight_kg": 61,
+      "height_cm": 158,
+      "serum_creatinine_mg_dl": 1.22,
+      "renal_function": "severe",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "VANCO_1G",
+      "name": "万古霉素",
+      "atc_code": "J01XA01",
+      "category": "antimicrobial",
+      "severity": "critical",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0102",
+    "patient_hash": "p_0066aabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "CIPRO_500",
+    "dose": {
+      "value": 1666.8,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-18T01:47:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0066aabbccddeeff",
+      "age": 57,
+      "weight_kg": 56.17,
+      "height_cm": 170,
+      "serum_creatinine_mg_dl": 0.93,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CIPRO_500",
+      "name": "环丙沙星片",
+      "atc_code": "J01MA02",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0103",
+    "patient_hash": "p_0067aabbccddeeff",
+    "department": "OBSTETRICS",
+    "drug_code": "DOXOR_10",
+    "dose": {
+      "value": 331.98,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-19T02:54:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0067aabbccddeeff",
+      "age": 62,
+      "weight_kg": 91.69,
+      "height_cm": 177,
+      "serum_creatinine_mg_dl": 1.24,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "DOXOR_10",
+      "name": "多柔比星",
+      "atc_code": "L01DB01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0104",
+    "patient_hash": "p_0068aabbccddeeff",
+    "department": "ONCOLOGY",
+    "drug_code": "WARF_3",
+    "dose": {
+      "value": 1493.95,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-20T03:01:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0068aabbccddeeff",
+      "age": 31,
+      "weight_kg": 75.26,
+      "height_cm": 181,
+      "serum_creatinine_mg_dl": 0.85,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "WARF_3",
+      "name": "华法林",
+      "atc_code": "B01AA03",
+      "category": "cardiovascular",
+      "severity": "high",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0105",
+    "patient_hash": "p_0069aabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "CEF_OPERAZONE",
+    "dose": {
+      "value": 206.69,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-21T04:08:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0069aabbccddeeff",
+      "age": 23,
+      "weight_kg": 47.72,
+      "height_cm": 165,
+      "serum_creatinine_mg_dl": 0.82,
+      "renal_function": "mild",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CEF_OPERAZONE",
+      "name": "头孢哌酮钠舒巴坦钠",
+      "atc_code": "J01DD62",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0106",
+    "patient_hash": "p_006aaabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "PEN_G",
+    "dose": {
+      "value": 294.45,
+      "unit": "iu",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-22T05:15:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_006aaabbccddeeff",
+      "age": 45,
+      "weight_kg": 84.77,
+      "height_cm": 176,
+      "serum_creatinine_mg_dl": 1.28,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [
+        {
+          "drug_code": "PEN_G",
+          "atc_prefix": "J01C",
+          "reaction": "皮疹"
+        }
+      ],
+      "history": []
+    },
+    "drug": {
+      "code": "PEN_G",
+      "name": "青霉素 G",
+      "atc_code": "J01CE01",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "iu"
+    }
+  },
+  {
+    "id": "ORD_0107",
+    "patient_hash": "p_006baabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "METOPROLOL_50",
+    "dose": {
+      "value": 139.15,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-23T06:22:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_006baabbccddeeff",
+      "age": 46,
+      "weight_kg": 91.41,
+      "height_cm": 172,
+      "serum_creatinine_mg_dl": 1.19,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "METOPROLOL_50",
+      "name": "酒石酸美托洛尔",
+      "atc_code": "C07AB02",
+      "category": "cardiovascular",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0108",
+    "patient_hash": "p_006caabbccddeeff",
+    "department": "ICU",
+    "drug_code": "LACTUL_100",
+    "dose": {
+      "value": 996.43,
+      "unit": "ml",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-24T07:29:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_006caabbccddeeff",
+      "age": 31,
+      "weight_kg": 69.51,
+      "height_cm": 166,
+      "serum_creatinine_mg_dl": 0.68,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "LACTUL_100",
+      "name": "乳果糖口服液",
+      "atc_code": "A06AD11",
+      "category": "gastrointestinal",
+      "severity": "low",
+      "dose_unit": "ml"
+    }
+  },
+  {
+    "id": "ORD_0109",
+    "patient_hash": "p_006daabbccddeeff",
+    "department": "ICU",
+    "drug_code": "PARACET_500",
+    "dose": {
+      "value": 827.79,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-25T08:36:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_006daabbccddeeff",
+      "age": 22,
+      "weight_kg": 53.05,
+      "height_cm": 152,
+      "serum_creatinine_mg_dl": 0.63,
+      "renal_function": "mild",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PARACET_500",
+      "name": "对乙酰氨基酚",
+      "atc_code": "N02BE01",
+      "category": "analgesic_antipyretic",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0110",
+    "patient_hash": "p_006eaabbccddeeff",
+    "department": "PEDIATRICS",
+    "drug_code": "LEVOFLOX_500",
+    "dose": {
+      "value": 1998.76,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-26T09:43:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_006eaabbccddeeff",
+      "age": 25,
+      "weight_kg": 67.18,
+      "height_cm": 184,
+      "serum_creatinine_mg_dl": 0.92,
+      "renal_function": "moderate",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "LEVOFLOX_500",
+      "name": "左氧氟沙星",
+      "atc_code": "J01MA12",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0111",
+    "patient_hash": "p_006faabbccddeeff",
+    "department": "PEDIATRICS",
+    "drug_code": "ATORVA_20",
+    "dose": {
+      "value": 627.33,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-27T00:50:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_006faabbccddeeff",
+      "age": 56,
+      "weight_kg": 78.5,
+      "height_cm": 156,
+      "serum_creatinine_mg_dl": 1.33,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "ATORVA_20",
+      "name": "阿托伐他汀",
+      "atc_code": "C10AA05",
+      "category": "cardiovascular",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0112",
+    "patient_hash": "p_0070aabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "METHYL_4",
+    "dose": {
+      "value": 856.88,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-28T01:57:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0070aabbccddeeff",
+      "age": 62,
+      "weight_kg": 64,
+      "height_cm": 183,
+      "serum_creatinine_mg_dl": 0.74,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "METHYL_4",
+      "name": "甲泼尼龙",
+      "atc_code": "H02AB04",
+      "category": "hormonal",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0113",
+    "patient_hash": "p_0071aabbccddeeff",
+    "department": "CARDIOLOGY",
+    "drug_code": "TACRO_1",
+    "dose": {
+      "value": 155.83,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-01T02:04:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0071aabbccddeeff",
+      "age": 40,
+      "weight_kg": 47.18,
+      "height_cm": 155,
+      "serum_creatinine_mg_dl": 0.68,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "TACRO_1",
+      "name": "他克莫司",
+      "atc_code": "L04AD02",
+      "category": "immunosuppressant",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0114",
+    "patient_hash": "p_0072aabbccddeeff",
+    "department": "ONCOLOGY",
+    "drug_code": "OMEPRAZ_20",
+    "dose": {
+      "value": 1940.4,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-02T03:11:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0072aabbccddeeff",
+      "age": 49,
+      "weight_kg": 81.55,
+      "height_cm": 181,
+      "serum_creatinine_mg_dl": 0.74,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "OMEPRAZ_20",
+      "name": "奥美拉唑肠溶胶囊",
+      "atc_code": "A02BC01",
+      "category": "gastrointestinal",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0115",
+    "patient_hash": "p_0073aabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "LACTUL_100",
+    "dose": {
+      "value": 1472.89,
+      "unit": "ml",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-03T04:18:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0073aabbccddeeff",
+      "age": 25,
+      "weight_kg": 89.19,
+      "height_cm": 184,
+      "serum_creatinine_mg_dl": 1.05,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "LACTUL_100",
+      "name": "乳果糖口服液",
+      "atc_code": "A06AD11",
+      "category": "gastrointestinal",
+      "severity": "low",
+      "dose_unit": "ml"
+    }
+  },
+  {
+    "id": "ORD_0116",
+    "patient_hash": "p_0074aabbccddeeff",
+    "department": "ICU",
+    "drug_code": "CISPLATIN_50",
+    "dose": {
+      "value": 576.27,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-04T05:25:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0074aabbccddeeff",
+      "age": 25,
+      "weight_kg": 94.76,
+      "height_cm": 184,
+      "serum_creatinine_mg_dl": 1.03,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CISPLATIN_50",
+      "name": "顺铂注射液",
+      "atc_code": "L01XA01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0117",
+    "patient_hash": "p_0075aabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "PEN_G",
+    "dose": {
+      "value": 1356.17,
+      "unit": "iu",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-05T06:32:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0075aabbccddeeff",
+      "age": 24,
+      "weight_kg": 68.53,
+      "height_cm": 152,
+      "serum_creatinine_mg_dl": 0.73,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PEN_G",
+      "name": "青霉素 G",
+      "atc_code": "J01CE01",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "iu"
+    }
+  },
+  {
+    "id": "ORD_0118",
+    "patient_hash": "p_0076aabbccddeeff",
+    "department": "PEDIATRICS",
+    "drug_code": "INSULIN_REG",
+    "dose": {
+      "value": 1064.77,
+      "unit": "iu",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-06T07:39:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0076aabbccddeeff",
+      "age": 39,
+      "weight_kg": 47.47,
+      "height_cm": 160,
+      "serum_creatinine_mg_dl": 0.69,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "INSULIN_REG",
+      "name": "正规胰岛素",
+      "atc_code": "A10AB01",
+      "category": "hormonal",
+      "severity": "critical",
+      "dose_unit": "iu"
+    }
+  },
+  {
+    "id": "ORD_0119",
+    "patient_hash": "p_0077aabbccddeeff",
+    "department": "OBSTETRICS",
+    "drug_code": "METRONID_500",
+    "dose": {
+      "value": 532,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-07T08:46:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0077aabbccddeeff",
+      "age": 26,
+      "weight_kg": 92.16,
+      "height_cm": 183,
+      "serum_creatinine_mg_dl": 0.64,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "METRONID_500",
+      "name": "甲硝唑",
+      "atc_code": "J01XD01",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0120",
+    "patient_hash": "p_0078aabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "PEN_G",
+    "dose": {
+      "value": 281.64,
+      "unit": "iu",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-08T09:53:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0078aabbccddeeff",
+      "age": 45,
+      "weight_kg": 60.19,
+      "height_cm": 161,
+      "serum_creatinine_mg_dl": 0.77,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [
+        {
+          "drug_code": "PEN_G",
+          "atc_prefix": "J01C",
+          "reaction": "皮疹"
+        }
+      ],
+      "history": []
+    },
+    "drug": {
+      "code": "PEN_G",
+      "name": "青霉素 G",
+      "atc_code": "J01CE01",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "iu"
+    }
+  },
+  {
+    "id": "ORD_0121",
+    "patient_hash": "p_0079aabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "IBUPROFEN_400",
+    "dose": {
+      "value": 1100.24,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-09T00:00:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0079aabbccddeeff",
+      "age": 29,
+      "weight_kg": 93.34,
+      "height_cm": 159,
+      "serum_creatinine_mg_dl": 0.86,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "IBUPROFEN_400",
+      "name": "布洛芬缓释片",
+      "atc_code": "M01AE01",
+      "category": "analgesic_antipyretic",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0122",
+    "patient_hash": "p_007aaabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "METHYL_4",
+    "dose": {
+      "value": 1418.72,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-10T01:07:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_007aaabbccddeeff",
+      "age": 25,
+      "weight_kg": 84.63,
+      "height_cm": 173,
+      "serum_creatinine_mg_dl": 0.66,
+      "renal_function": "mild",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "METHYL_4",
+      "name": "甲泼尼龙",
+      "atc_code": "H02AB04",
+      "category": "hormonal",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0123",
+    "patient_hash": "p_007baabbccddeeff",
+    "department": "ONCOLOGY",
+    "drug_code": "PARACET_500",
+    "dose": {
+      "value": 350.69,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-11T02:14:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_007baabbccddeeff",
+      "age": 23,
+      "weight_kg": 86.71,
+      "height_cm": 161,
+      "serum_creatinine_mg_dl": 0.84,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PARACET_500",
+      "name": "对乙酰氨基酚",
+      "atc_code": "N02BE01",
+      "category": "analgesic_antipyretic",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0124",
+    "patient_hash": "p_007caabbccddeeff",
+    "department": "INFECTIOUS",
+    "drug_code": "DOXOR_10",
+    "dose": {
+      "value": 1566.95,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-12T03:21:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_007caabbccddeeff",
+      "age": 19,
+      "weight_kg": 61.04,
+      "height_cm": 167,
+      "serum_creatinine_mg_dl": 1.15,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "DOXOR_10",
+      "name": "多柔比星",
+      "atc_code": "L01DB01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0125",
+    "patient_hash": "p_007daabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "PACLITAX_300",
+    "dose": {
+      "value": 1803.52,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-13T04:28:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_007daabbccddeeff",
+      "age": 18,
+      "weight_kg": 81.49,
+      "height_cm": 154,
+      "serum_creatinine_mg_dl": 1.39,
+      "renal_function": "mild",
+      "hepatic_function": "A",
+      "pregnancy": true,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PACLITAX_300",
+      "name": "紫杉醇",
+      "atc_code": "L01CD01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0126",
+    "patient_hash": "p_007eaabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "MYCOPHEN_500",
+    "dose": {
+      "value": 1804.17,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-14T05:35:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_007eaabbccddeeff",
+      "age": 37,
+      "weight_kg": 52.72,
+      "height_cm": 173,
+      "serum_creatinine_mg_dl": 0.91,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "MYCOPHEN_500",
+      "name": "吗替麦考酚酯",
+      "atc_code": "L04AA06",
+      "category": "immunosuppressant",
+      "severity": "high",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0127",
+    "patient_hash": "p_007faabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "ASPIRIN_100",
+    "dose": {
+      "value": 1956.6,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-15T06:42:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_007faabbccddeeff",
+      "age": 30,
+      "weight_kg": 91.77,
+      "height_cm": 168,
+      "serum_creatinine_mg_dl": 1.34,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": true,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "ASPIRIN_100",
+      "name": "阿司匹林肠溶片",
+      "atc_code": "B01AC06",
+      "category": "cardiovascular",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0128",
+    "patient_hash": "p_0080aabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "IOHEXOL_100",
+    "dose": {
+      "value": 1496.42,
+      "unit": "ml",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-16T07:49:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0080aabbccddeeff",
+      "age": 42,
+      "weight_kg": 72.83,
+      "height_cm": 160,
+      "serum_creatinine_mg_dl": 0.68,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": true,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "IOHEXOL_100",
+      "name": "碘海醇注射液",
+      "atc_code": "V08AB02",
+      "category": "contrast_media",
+      "severity": "high",
+      "dose_unit": "ml"
+    }
+  },
+  {
+    "id": "ORD_0129",
+    "patient_hash": "p_0081aabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "DOXOR_10",
+    "dose": {
+      "value": 371.61,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-17T08:56:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0081aabbccddeeff",
+      "age": 49,
+      "weight_kg": 63.07,
+      "height_cm": 172,
+      "serum_creatinine_mg_dl": 0.74,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "DOXOR_10",
+      "name": "多柔比星",
+      "atc_code": "L01DB01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0130",
+    "patient_hash": "p_0082aabbccddeeff",
+    "department": "NEPHROLOGY",
+    "drug_code": "IBUPROFEN_400",
+    "dose": {
+      "value": 582.4,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-18T09:03:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0082aabbccddeeff",
+      "age": 19,
+      "weight_kg": 50.54,
+      "height_cm": 183,
+      "serum_creatinine_mg_dl": 0.64,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "IBUPROFEN_400",
+      "name": "布洛芬缓释片",
+      "atc_code": "M01AE01",
+      "category": "analgesic_antipyretic",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0131",
+    "patient_hash": "p_0083aabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "CISPLATIN_50",
+    "dose": {
+      "value": 193.07,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-19T00:10:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0083aabbccddeeff",
+      "age": 50,
+      "weight_kg": 64.18,
+      "height_cm": 172,
+      "serum_creatinine_mg_dl": 0.98,
+      "renal_function": "severe",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CISPLATIN_50",
+      "name": "顺铂注射液",
+      "atc_code": "L01XA01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0132",
+    "patient_hash": "p_0084aabbccddeeff",
+    "department": "NEPHROLOGY",
+    "drug_code": "WARF_3",
+    "dose": {
+      "value": 1892.61,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-20T01:17:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0084aabbccddeeff",
+      "age": 44,
+      "weight_kg": 78.42,
+      "height_cm": 167,
+      "serum_creatinine_mg_dl": 1.23,
+      "renal_function": "esrd",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "WARF_3",
+      "name": "华法林",
+      "atc_code": "B01AA03",
+      "category": "cardiovascular",
+      "severity": "high",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0133",
+    "patient_hash": "p_0085aabbccddeeff",
+    "department": "INFECTIOUS",
+    "drug_code": "CYCLO_500",
+    "dose": {
+      "value": 1362.03,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-21T02:24:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0085aabbccddeeff",
+      "age": 38,
+      "weight_kg": 46.32,
+      "height_cm": 160,
+      "serum_creatinine_mg_dl": 1.25,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CYCLO_500",
+      "name": "环磷酰胺",
+      "atc_code": "L01AA01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0134",
+    "patient_hash": "p_0086aabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "CEF_OPERAZONE",
+    "dose": {
+      "value": 1311.69,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-22T03:31:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0086aabbccddeeff",
+      "age": 60,
+      "weight_kg": 57.18,
+      "height_cm": 181,
+      "serum_creatinine_mg_dl": 1.06,
+      "renal_function": "normal",
+      "hepatic_function": "B",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CEF_OPERAZONE",
+      "name": "头孢哌酮钠舒巴坦钠",
+      "atc_code": "J01DD62",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0135",
+    "patient_hash": "p_0087aabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "DIGOX_025",
+    "dose": {
+      "value": 1679.98,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-23T04:38:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0087aabbccddeeff",
+      "age": 48,
+      "weight_kg": 48.49,
+      "height_cm": 160,
+      "serum_creatinine_mg_dl": 1.03,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "DIGOX_025",
+      "name": "地高辛",
+      "atc_code": "C01AA05",
+      "category": "cardiovascular",
+      "severity": "high",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0136",
+    "patient_hash": "p_0088aabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "VANCO_1G",
+    "dose": {
+      "value": 1634.3,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-24T05:45:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0088aabbccddeeff",
+      "age": 33,
+      "weight_kg": 47.83,
+      "height_cm": 171,
+      "serum_creatinine_mg_dl": 1.13,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "VANCO_1G",
+      "name": "万古霉素",
+      "atc_code": "J01XA01",
+      "category": "antimicrobial",
+      "severity": "critical",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0137",
+    "patient_hash": "p_0089aabbccddeeff",
+    "department": "ONCOLOGY",
+    "drug_code": "VANCO_1G",
+    "dose": {
+      "value": 997.92,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-25T06:52:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0089aabbccddeeff",
+      "age": 35,
+      "weight_kg": 75.02,
+      "height_cm": 161,
+      "serum_creatinine_mg_dl": 0.65,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "VANCO_1G",
+      "name": "万古霉素",
+      "atc_code": "J01XA01",
+      "category": "antimicrobial",
+      "severity": "critical",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0138",
+    "patient_hash": "p_008aaabbccddeeff",
+    "department": "INFECTIOUS",
+    "drug_code": "CYCLO_500",
+    "dose": {
+      "value": 933.12,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-26T07:59:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_008aaabbccddeeff",
+      "age": 62,
+      "weight_kg": 76.38,
+      "height_cm": 155,
+      "serum_creatinine_mg_dl": 1.31,
+      "renal_function": "normal",
+      "hepatic_function": "B",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CYCLO_500",
+      "name": "环磷酰胺",
+      "atc_code": "L01AA01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0139",
+    "patient_hash": "p_008baabbccddeeff",
+    "department": "PEDIATRICS",
+    "drug_code": "CISPLATIN_50",
+    "dose": {
+      "value": 1457.17,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-27T08:06:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_008baabbccddeeff",
+      "age": 34,
+      "weight_kg": 89.97,
+      "height_cm": 159,
+      "serum_creatinine_mg_dl": 0.81,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CISPLATIN_50",
+      "name": "顺铂注射液",
+      "atc_code": "L01XA01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0140",
+    "patient_hash": "p_008caabbccddeeff",
+    "department": "INFECTIOUS",
+    "drug_code": "CEFTRIAX_1G",
+    "dose": {
+      "value": 1767.41,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-28T09:13:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_008caabbccddeeff",
+      "age": 37,
+      "weight_kg": 55.46,
+      "height_cm": 163,
+      "serum_creatinine_mg_dl": 0.85,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CEFTRIAX_1G",
+      "name": "头孢曲松钠",
+      "atc_code": "J01DD04",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0141",
+    "patient_hash": "p_008daabbccddeeff",
+    "department": "PEDIATRICS",
+    "drug_code": "DIGOX_025",
+    "dose": {
+      "value": 838.14,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-01T00:20:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_008daabbccddeeff",
+      "age": 72,
+      "weight_kg": 78.2,
+      "height_cm": 179,
+      "serum_creatinine_mg_dl": 1.12,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "DIGOX_025",
+      "name": "地高辛",
+      "atc_code": "C01AA05",
+      "category": "cardiovascular",
+      "severity": "high",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0142",
+    "patient_hash": "p_008eaabbccddeeff",
+    "department": "NEPHROLOGY",
+    "drug_code": "PEN_G",
+    "dose": {
+      "value": 857.27,
+      "unit": "iu",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-02T01:27:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_008eaabbccddeeff",
+      "age": 52,
+      "weight_kg": 47.48,
+      "height_cm": 177,
+      "serum_creatinine_mg_dl": 1.14,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PEN_G",
+      "name": "青霉素 G",
+      "atc_code": "J01CE01",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "iu"
+    }
+  },
+  {
+    "id": "ORD_0143",
+    "patient_hash": "p_008faabbccddeeff",
+    "department": "CARDIOLOGY",
+    "drug_code": "CEFTRIAX_1G",
+    "dose": {
+      "value": 213.79,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-03T02:34:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_008faabbccddeeff",
+      "age": 57,
+      "weight_kg": 47.06,
+      "height_cm": 182,
+      "serum_creatinine_mg_dl": 1.18,
+      "renal_function": "mild",
+      "hepatic_function": "C",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CEFTRIAX_1G",
+      "name": "头孢曲松钠",
+      "atc_code": "J01DD04",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0144",
+    "patient_hash": "p_0090aabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "MEROPENEM_500",
+    "dose": {
+      "value": 825.02,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-04T03:41:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0090aabbccddeeff",
+      "age": 30,
+      "weight_kg": 47.41,
+      "height_cm": 150,
+      "serum_creatinine_mg_dl": 1.39,
+      "renal_function": "mild",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "MEROPENEM_500",
+      "name": "美罗培南",
+      "atc_code": "J01DH02",
+      "category": "antimicrobial",
+      "severity": "critical",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0145",
+    "patient_hash": "p_0091aabbccddeeff",
+    "department": "CARDIOLOGY",
+    "drug_code": "MYCOPHEN_500",
+    "dose": {
+      "value": 881.67,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-05T04:48:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0091aabbccddeeff",
+      "age": 55,
+      "weight_kg": 48.42,
+      "height_cm": 169,
+      "serum_creatinine_mg_dl": 1.04,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "MYCOPHEN_500",
+      "name": "吗替麦考酚酯",
+      "atc_code": "L04AA06",
+      "category": "immunosuppressant",
+      "severity": "high",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0146",
+    "patient_hash": "p_0092aabbccddeeff",
+    "department": "ONCOLOGY",
+    "drug_code": "MEROPENEM_500",
+    "dose": {
+      "value": 335.4,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-06T05:55:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0092aabbccddeeff",
+      "age": 50,
+      "weight_kg": 71.29,
+      "height_cm": 172,
+      "serum_creatinine_mg_dl": 1.04,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "MEROPENEM_500",
+      "name": "美罗培南",
+      "atc_code": "J01DH02",
+      "category": "antimicrobial",
+      "severity": "critical",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0147",
+    "patient_hash": "p_0093aabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "CEFTRIAX_1G",
+    "dose": {
+      "value": 316.69,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-07T06:02:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0093aabbccddeeff",
+      "age": 61,
+      "weight_kg": 64.87,
+      "height_cm": 173,
+      "serum_creatinine_mg_dl": 1.16,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CEFTRIAX_1G",
+      "name": "头孢曲松钠",
+      "atc_code": "J01DD04",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0148",
+    "patient_hash": "p_0094aabbccddeeff",
+    "department": "INFECTIOUS",
+    "drug_code": "IBUPROFEN_400",
+    "dose": {
+      "value": 1369.76,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-08T07:09:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0094aabbccddeeff",
+      "age": 4,
+      "weight_kg": 61.64,
+      "height_cm": 167,
+      "serum_creatinine_mg_dl": 1.13,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "IBUPROFEN_400",
+      "name": "布洛芬缓释片",
+      "atc_code": "M01AE01",
+      "category": "analgesic_antipyretic",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0149",
+    "patient_hash": "p_0095aabbccddeeff",
+    "department": "PEDIATRICS",
+    "drug_code": "PARACET_500",
+    "dose": {
+      "value": 194.33,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-09T08:16:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0095aabbccddeeff",
+      "age": 27,
+      "weight_kg": 67.02,
+      "height_cm": 154,
+      "serum_creatinine_mg_dl": 1.38,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PARACET_500",
+      "name": "对乙酰氨基酚",
+      "atc_code": "N02BE01",
+      "category": "analgesic_antipyretic",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0150",
+    "patient_hash": "p_0096aabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "METHYL_4",
+    "dose": {
+      "value": 1662.89,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-10T09:23:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0096aabbccddeeff",
+      "age": 52,
+      "weight_kg": 77.7,
+      "height_cm": 185,
+      "serum_creatinine_mg_dl": 0.88,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "METHYL_4",
+      "name": "甲泼尼龙",
+      "atc_code": "H02AB04",
+      "category": "hormonal",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0151",
+    "patient_hash": "p_0097aabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "LEVOFLOX_500",
+    "dose": {
+      "value": 1829.78,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-11T00:30:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0097aabbccddeeff",
+      "age": 32,
+      "weight_kg": 73.39,
+      "height_cm": 175,
+      "serum_creatinine_mg_dl": 0.78,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "LEVOFLOX_500",
+      "name": "左氧氟沙星",
+      "atc_code": "J01MA12",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0152",
+    "patient_hash": "p_0098aabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "PARACET_500",
+    "dose": {
+      "value": 1300.95,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-12T01:37:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0098aabbccddeeff",
+      "age": 54,
+      "weight_kg": 60.06,
+      "height_cm": 185,
+      "serum_creatinine_mg_dl": 0.74,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PARACET_500",
+      "name": "对乙酰氨基酚",
+      "atc_code": "N02BE01",
+      "category": "analgesic_antipyretic",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0153",
+    "patient_hash": "p_0099aabbccddeeff",
+    "department": "CARDIOLOGY",
+    "drug_code": "ASPIRIN_100",
+    "dose": {
+      "value": 743.53,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-13T02:44:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_0099aabbccddeeff",
+      "age": 47,
+      "weight_kg": 79.54,
+      "height_cm": 185,
+      "serum_creatinine_mg_dl": 1.32,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "ASPIRIN_100",
+      "name": "阿司匹林肠溶片",
+      "atc_code": "B01AC06",
+      "category": "cardiovascular",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0154",
+    "patient_hash": "p_009aaabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "PEN_G",
+    "dose": {
+      "value": 449.23,
+      "unit": "iu",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-14T03:51:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_009aaabbccddeeff",
+      "age": 40,
+      "weight_kg": 51.75,
+      "height_cm": 174,
+      "serum_creatinine_mg_dl": 0.96,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PEN_G",
+      "name": "青霉素 G",
+      "atc_code": "J01CE01",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "iu"
+    }
+  },
+  {
+    "id": "ORD_0155",
+    "patient_hash": "p_009baabbccddeeff",
+    "department": "CARDIOLOGY",
+    "drug_code": "CEF_OPERAZONE",
+    "dose": {
+      "value": 1166.06,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-15T04:58:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_009baabbccddeeff",
+      "age": 55,
+      "weight_kg": 52.8,
+      "height_cm": 155,
+      "serum_creatinine_mg_dl": 0.96,
+      "renal_function": "normal",
+      "hepatic_function": "C",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CEF_OPERAZONE",
+      "name": "头孢哌酮钠舒巴坦钠",
+      "atc_code": "J01DD62",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0156",
+    "patient_hash": "p_009caabbccddeeff",
+    "department": "INFECTIOUS",
+    "drug_code": "CEF_OPERAZONE",
+    "dose": {
+      "value": 1330.33,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-16T05:05:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_009caabbccddeeff",
+      "age": 62,
+      "weight_kg": 51.85,
+      "height_cm": 158,
+      "serum_creatinine_mg_dl": 0.7,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": true,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CEF_OPERAZONE",
+      "name": "头孢哌酮钠舒巴坦钠",
+      "atc_code": "J01DD62",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0157",
+    "patient_hash": "p_009daabbccddeeff",
+    "department": "CARDIOLOGY",
+    "drug_code": "WARF_3",
+    "dose": {
+      "value": 1923.15,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-17T06:12:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_009daabbccddeeff",
+      "age": 47,
+      "weight_kg": 56.84,
+      "height_cm": 169,
+      "serum_creatinine_mg_dl": 0.61,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "WARF_3",
+      "name": "华法林",
+      "atc_code": "B01AA03",
+      "category": "cardiovascular",
+      "severity": "high",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0158",
+    "patient_hash": "p_009eaabbccddeeff",
+    "department": "INFECTIOUS",
+    "drug_code": "AMOX_500",
+    "dose": {
+      "value": 1927.73,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-18T07:19:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_009eaabbccddeeff",
+      "age": 49,
+      "weight_kg": 50.13,
+      "height_cm": 169,
+      "serum_creatinine_mg_dl": 0.6,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "AMOX_500",
+      "name": "阿莫西林胶囊",
+      "atc_code": "J01CA04",
+      "category": "antimicrobial",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0159",
+    "patient_hash": "p_009faabbccddeeff",
+    "department": "ONCOLOGY",
+    "drug_code": "CYCLO_500",
+    "dose": {
+      "value": 1019.8,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-19T08:26:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_009faabbccddeeff",
+      "age": 60,
+      "weight_kg": 85.08,
+      "height_cm": 164,
+      "serum_creatinine_mg_dl": 1.15,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CYCLO_500",
+      "name": "环磷酰胺",
+      "atc_code": "L01AA01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0160",
+    "patient_hash": "p_00a0aabbccddeeff",
+    "department": "CARDIOLOGY",
+    "drug_code": "CYCLO_500",
+    "dose": {
+      "value": 1799.85,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-20T09:33:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00a0aabbccddeeff",
+      "age": 53,
+      "weight_kg": 45.27,
+      "height_cm": 153,
+      "serum_creatinine_mg_dl": 0.62,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CYCLO_500",
+      "name": "环磷酰胺",
+      "atc_code": "L01AA01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0161",
+    "patient_hash": "p_00a1aabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "PARACET_500",
+    "dose": {
+      "value": 355.73,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-21T00:40:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00a1aabbccddeeff",
+      "age": 39,
+      "weight_kg": 59.55,
+      "height_cm": 179,
+      "serum_creatinine_mg_dl": 0.98,
+      "renal_function": "severe",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PARACET_500",
+      "name": "对乙酰氨基酚",
+      "atc_code": "N02BE01",
+      "category": "analgesic_antipyretic",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0162",
+    "patient_hash": "p_00a2aabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "CEF_OPERAZONE",
+    "dose": {
+      "value": 667.96,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-22T01:47:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00a2aabbccddeeff",
+      "age": 60,
+      "weight_kg": 86.42,
+      "height_cm": 150,
+      "serum_creatinine_mg_dl": 1.2,
+      "renal_function": "normal",
+      "hepatic_function": "B",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CEF_OPERAZONE",
+      "name": "头孢哌酮钠舒巴坦钠",
+      "atc_code": "J01DD62",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0163",
+    "patient_hash": "p_00a3aabbccddeeff",
+    "department": "ONCOLOGY",
+    "drug_code": "VANCO_1G",
+    "dose": {
+      "value": 423.37,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-23T02:54:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00a3aabbccddeeff",
+      "age": 60,
+      "weight_kg": 91.52,
+      "height_cm": 171,
+      "serum_creatinine_mg_dl": 1.22,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "VANCO_1G",
+      "name": "万古霉素",
+      "atc_code": "J01XA01",
+      "category": "antimicrobial",
+      "severity": "critical",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0164",
+    "patient_hash": "p_00a4aabbccddeeff",
+    "department": "OBSTETRICS",
+    "drug_code": "METOPROLOL_50",
+    "dose": {
+      "value": 823.56,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-24T03:01:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00a4aabbccddeeff",
+      "age": 64,
+      "weight_kg": 45.11,
+      "height_cm": 158,
+      "serum_creatinine_mg_dl": 1.21,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "METOPROLOL_50",
+      "name": "酒石酸美托洛尔",
+      "atc_code": "C07AB02",
+      "category": "cardiovascular",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0165",
+    "patient_hash": "p_00a5aabbccddeeff",
+    "department": "CARDIOLOGY",
+    "drug_code": "METRONID_500",
+    "dose": {
+      "value": 741.94,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-25T04:08:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00a5aabbccddeeff",
+      "age": 19,
+      "weight_kg": 61.59,
+      "height_cm": 156,
+      "serum_creatinine_mg_dl": 1.09,
+      "renal_function": "esrd",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "METRONID_500",
+      "name": "甲硝唑",
+      "atc_code": "J01XD01",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0166",
+    "patient_hash": "p_00a6aabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "PREDNIS_5",
+    "dose": {
+      "value": 1948.31,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-26T05:15:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00a6aabbccddeeff",
+      "age": 48,
+      "weight_kg": 68.87,
+      "height_cm": 164,
+      "serum_creatinine_mg_dl": 0.66,
+      "renal_function": "mild",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PREDNIS_5",
+      "name": "泼尼松",
+      "atc_code": "H02AB07",
+      "category": "hormonal",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0167",
+    "patient_hash": "p_00a7aabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "MYCOPHEN_500",
+    "dose": {
+      "value": 1724.78,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-27T06:22:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00a7aabbccddeeff",
+      "age": 58,
+      "weight_kg": 48.29,
+      "height_cm": 159,
+      "serum_creatinine_mg_dl": 1.12,
+      "renal_function": "mild",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "MYCOPHEN_500",
+      "name": "吗替麦考酚酯",
+      "atc_code": "L04AA06",
+      "category": "immunosuppressant",
+      "severity": "high",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0168",
+    "patient_hash": "p_00a8aabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "ATORVA_20",
+    "dose": {
+      "value": 644.85,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-28T07:29:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00a8aabbccddeeff",
+      "age": 65,
+      "weight_kg": 47.19,
+      "height_cm": 172,
+      "serum_creatinine_mg_dl": 1.15,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "ATORVA_20",
+      "name": "阿托伐他汀",
+      "atc_code": "C10AA05",
+      "category": "cardiovascular",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0169",
+    "patient_hash": "p_00a9aabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "IBUPROFEN_400",
+    "dose": {
+      "value": 300.67,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-01T08:36:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00a9aabbccddeeff",
+      "age": 4,
+      "weight_kg": 87.82,
+      "height_cm": 171,
+      "serum_creatinine_mg_dl": 0.9,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "IBUPROFEN_400",
+      "name": "布洛芬缓释片",
+      "atc_code": "M01AE01",
+      "category": "analgesic_antipyretic",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0170",
+    "patient_hash": "p_00aaaabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "DOXOR_10",
+    "dose": {
+      "value": 271.6,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-02T09:43:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00aaaabbccddeeff",
+      "age": 23,
+      "weight_kg": 56.41,
+      "height_cm": 155,
+      "serum_creatinine_mg_dl": 1.18,
+      "renal_function": "esrd",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "DOXOR_10",
+      "name": "多柔比星",
+      "atc_code": "L01DB01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0171",
+    "patient_hash": "p_00abaabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "CEF_OPERAZONE",
+    "dose": {
+      "value": 212.49,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-03T00:50:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00abaabbccddeeff",
+      "age": 29,
+      "weight_kg": 88.51,
+      "height_cm": 182,
+      "serum_creatinine_mg_dl": 0.78,
+      "renal_function": "severe",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CEF_OPERAZONE",
+      "name": "头孢哌酮钠舒巴坦钠",
+      "atc_code": "J01DD62",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0172",
+    "patient_hash": "p_00acaabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "PEN_G",
+    "dose": {
+      "value": 1243.82,
+      "unit": "iu",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-04T01:57:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00acaabbccddeeff",
+      "age": 65,
+      "weight_kg": 60.9,
+      "height_cm": 169,
+      "serum_creatinine_mg_dl": 0.63,
+      "renal_function": "normal",
+      "hepatic_function": "C",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PEN_G",
+      "name": "青霉素 G",
+      "atc_code": "J01CE01",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "iu"
+    }
+  },
+  {
+    "id": "ORD_0173",
+    "patient_hash": "p_00adaabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "INSULIN_REG",
+    "dose": {
+      "value": 1323.81,
+      "unit": "iu",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-05T02:04:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00adaabbccddeeff",
+      "age": 45,
+      "weight_kg": 47.93,
+      "height_cm": 155,
+      "serum_creatinine_mg_dl": 0.89,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "INSULIN_REG",
+      "name": "正规胰岛素",
+      "atc_code": "A10AB01",
+      "category": "hormonal",
+      "severity": "critical",
+      "dose_unit": "iu"
+    }
+  },
+  {
+    "id": "ORD_0174",
+    "patient_hash": "p_00aeaabbccddeeff",
+    "department": "OBSTETRICS",
+    "drug_code": "LEVOFLOX_500",
+    "dose": {
+      "value": 479.68,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-06T03:11:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00aeaabbccddeeff",
+      "age": 59,
+      "weight_kg": 67.69,
+      "height_cm": 176,
+      "serum_creatinine_mg_dl": 1.22,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "LEVOFLOX_500",
+      "name": "左氧氟沙星",
+      "atc_code": "J01MA12",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0175",
+    "patient_hash": "p_00afaabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "PACLITAX_300",
+    "dose": {
+      "value": 1176.92,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-07T04:18:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00afaabbccddeeff",
+      "age": 35,
+      "weight_kg": 75.56,
+      "height_cm": 171,
+      "serum_creatinine_mg_dl": 1.37,
+      "renal_function": "normal",
+      "hepatic_function": "C",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PACLITAX_300",
+      "name": "紫杉醇",
+      "atc_code": "L01CD01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0176",
+    "patient_hash": "p_00b0aabbccddeeff",
+    "department": "NEPHROLOGY",
+    "drug_code": "CYCLO_500",
+    "dose": {
+      "value": 1937.88,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-08T05:25:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00b0aabbccddeeff",
+      "age": 58,
+      "weight_kg": 90.63,
+      "height_cm": 164,
+      "serum_creatinine_mg_dl": 1.37,
+      "renal_function": "normal",
+      "hepatic_function": "B",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CYCLO_500",
+      "name": "环磷酰胺",
+      "atc_code": "L01AA01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0177",
+    "patient_hash": "p_00b1aabbccddeeff",
+    "department": "PEDIATRICS",
+    "drug_code": "CIPRO_500",
+    "dose": {
+      "value": 1869.01,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-09T06:32:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00b1aabbccddeeff",
+      "age": 56,
+      "weight_kg": 59.48,
+      "height_cm": 179,
+      "serum_creatinine_mg_dl": 0.84,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CIPRO_500",
+      "name": "环丙沙星片",
+      "atc_code": "J01MA02",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0178",
+    "patient_hash": "p_00b2aabbccddeeff",
+    "department": "INFECTIOUS",
+    "drug_code": "MYCOPHEN_500",
+    "dose": {
+      "value": 1339.61,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-10T07:39:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00b2aabbccddeeff",
+      "age": 27,
+      "weight_kg": 77.43,
+      "height_cm": 174,
+      "serum_creatinine_mg_dl": 1.33,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "MYCOPHEN_500",
+      "name": "吗替麦考酚酯",
+      "atc_code": "L04AA06",
+      "category": "immunosuppressant",
+      "severity": "high",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0179",
+    "patient_hash": "p_00b3aabbccddeeff",
+    "department": "INFECTIOUS",
+    "drug_code": "PARACET_500",
+    "dose": {
+      "value": 1110.73,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-11T08:46:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00b3aabbccddeeff",
+      "age": 35,
+      "weight_kg": 94.47,
+      "height_cm": 161,
+      "serum_creatinine_mg_dl": 0.69,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PARACET_500",
+      "name": "对乙酰氨基酚",
+      "atc_code": "N02BE01",
+      "category": "analgesic_antipyretic",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0180",
+    "patient_hash": "p_00b4aabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "IBUPROFEN_400",
+    "dose": {
+      "value": 1633.1,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-12T09:53:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00b4aabbccddeeff",
+      "age": 51,
+      "weight_kg": 88.19,
+      "height_cm": 184,
+      "serum_creatinine_mg_dl": 1.32,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "IBUPROFEN_400",
+      "name": "布洛芬缓释片",
+      "atc_code": "M01AE01",
+      "category": "analgesic_antipyretic",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0181",
+    "patient_hash": "p_00b5aabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "ASPIRIN_100",
+    "dose": {
+      "value": 130.19,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-13T00:00:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00b5aabbccddeeff",
+      "age": 41,
+      "weight_kg": 57.93,
+      "height_cm": 175,
+      "serum_creatinine_mg_dl": 0.67,
+      "renal_function": "esrd",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "ASPIRIN_100",
+      "name": "阿司匹林肠溶片",
+      "atc_code": "B01AC06",
+      "category": "cardiovascular",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0182",
+    "patient_hash": "p_00b6aabbccddeeff",
+    "department": "ONCOLOGY",
+    "drug_code": "TACRO_1",
+    "dose": {
+      "value": 1966.19,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-14T01:07:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00b6aabbccddeeff",
+      "age": 33,
+      "weight_kg": 57.66,
+      "height_cm": 161,
+      "serum_creatinine_mg_dl": 0.74,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "TACRO_1",
+      "name": "他克莫司",
+      "atc_code": "L04AD02",
+      "category": "immunosuppressant",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0183",
+    "patient_hash": "p_00b7aabbccddeeff",
+    "department": "ICU",
+    "drug_code": "PACLITAX_300",
+    "dose": {
+      "value": 1898.11,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-15T02:14:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00b7aabbccddeeff",
+      "age": 50,
+      "weight_kg": 52.62,
+      "height_cm": 152,
+      "serum_creatinine_mg_dl": 0.93,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PACLITAX_300",
+      "name": "紫杉醇",
+      "atc_code": "L01CD01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0184",
+    "patient_hash": "p_00b8aabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "DIGOX_025",
+    "dose": {
+      "value": 1184.47,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-16T03:21:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00b8aabbccddeeff",
+      "age": 32,
+      "weight_kg": 87.48,
+      "height_cm": 176,
+      "serum_creatinine_mg_dl": 1.08,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "DIGOX_025",
+      "name": "地高辛",
+      "atc_code": "C01AA05",
+      "category": "cardiovascular",
+      "severity": "high",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0185",
+    "patient_hash": "p_00b9aabbccddeeff",
+    "department": "OBSTETRICS",
+    "drug_code": "MYCOPHEN_500",
+    "dose": {
+      "value": 1263.66,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-17T04:28:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00b9aabbccddeeff",
+      "age": 65,
+      "weight_kg": 78.86,
+      "height_cm": 182,
+      "serum_creatinine_mg_dl": 1.1,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": true,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "MYCOPHEN_500",
+      "name": "吗替麦考酚酯",
+      "atc_code": "L04AA06",
+      "category": "immunosuppressant",
+      "severity": "high",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0186",
+    "patient_hash": "p_00baaabbccddeeff",
+    "department": "ICU",
+    "drug_code": "INSULIN_REG",
+    "dose": {
+      "value": 1895.2,
+      "unit": "iu",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-18T05:35:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00baaabbccddeeff",
+      "age": 64,
+      "weight_kg": 79.61,
+      "height_cm": 165,
+      "serum_creatinine_mg_dl": 0.84,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "INSULIN_REG",
+      "name": "正规胰岛素",
+      "atc_code": "A10AB01",
+      "category": "hormonal",
+      "severity": "critical",
+      "dose_unit": "iu"
+    }
+  },
+  {
+    "id": "ORD_0187",
+    "patient_hash": "p_00bbaabbccddeeff",
+    "department": "PEDIATRICS",
+    "drug_code": "AZITHRO_500",
+    "dose": {
+      "value": 1826.46,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-19T06:42:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00bbaabbccddeeff",
+      "age": 42,
+      "weight_kg": 82.52,
+      "height_cm": 174,
+      "serum_creatinine_mg_dl": 0.68,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "AZITHRO_500",
+      "name": "阿奇霉素分散片",
+      "atc_code": "J01FA10",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0188",
+    "patient_hash": "p_00bcaabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "AZITHRO_500",
+    "dose": {
+      "value": 112.67,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-20T07:49:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00bcaabbccddeeff",
+      "age": 26,
+      "weight_kg": 69.12,
+      "height_cm": 152,
+      "serum_creatinine_mg_dl": 1.38,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "AZITHRO_500",
+      "name": "阿奇霉素分散片",
+      "atc_code": "J01FA10",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0189",
+    "patient_hash": "p_00bdaabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "MYCOPHEN_500",
+    "dose": {
+      "value": 1207.25,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-21T08:56:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00bdaabbccddeeff",
+      "age": 21,
+      "weight_kg": 87.98,
+      "height_cm": 173,
+      "serum_creatinine_mg_dl": 0.94,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "MYCOPHEN_500",
+      "name": "吗替麦考酚酯",
+      "atc_code": "L04AA06",
+      "category": "immunosuppressant",
+      "severity": "high",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0190",
+    "patient_hash": "p_00beaabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "PACLITAX_300",
+    "dose": {
+      "value": 818.38,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-22T09:03:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00beaabbccddeeff",
+      "age": 50,
+      "weight_kg": 59.74,
+      "height_cm": 156,
+      "serum_creatinine_mg_dl": 0.91,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PACLITAX_300",
+      "name": "紫杉醇",
+      "atc_code": "L01CD01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0191",
+    "patient_hash": "p_00bfaabbccddeeff",
+    "department": "OBSTETRICS",
+    "drug_code": "PEN_G",
+    "dose": {
+      "value": 1663.3,
+      "unit": "iu",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-23T00:10:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00bfaabbccddeeff",
+      "age": 57,
+      "weight_kg": 54.53,
+      "height_cm": 167,
+      "serum_creatinine_mg_dl": 0.8,
+      "renal_function": "mild",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PEN_G",
+      "name": "青霉素 G",
+      "atc_code": "J01CE01",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "iu"
+    }
+  },
+  {
+    "id": "ORD_0192",
+    "patient_hash": "p_00c0aabbccddeeff",
+    "department": "NEPHROLOGY",
+    "drug_code": "PACLITAX_300",
+    "dose": {
+      "value": 1744.38,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-24T01:17:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00c0aabbccddeeff",
+      "age": 56,
+      "weight_kg": 80.49,
+      "height_cm": 175,
+      "serum_creatinine_mg_dl": 0.77,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PACLITAX_300",
+      "name": "紫杉醇",
+      "atc_code": "L01CD01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0193",
+    "patient_hash": "p_00c1aabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "PEN_G",
+    "dose": {
+      "value": 805.13,
+      "unit": "iu",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-25T02:24:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00c1aabbccddeeff",
+      "age": 21,
+      "weight_kg": 60.51,
+      "height_cm": 181,
+      "serum_creatinine_mg_dl": 1.24,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "PEN_G",
+      "name": "青霉素 G",
+      "atc_code": "J01CE01",
+      "category": "antimicrobial",
+      "severity": "high",
+      "dose_unit": "iu"
+    }
+  },
+  {
+    "id": "ORD_0194",
+    "patient_hash": "p_00c2aabbccddeeff",
+    "department": "EMERGENCY",
+    "drug_code": "ATORVA_20",
+    "dose": {
+      "value": 1243.86,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-26T03:31:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00c2aabbccddeeff",
+      "age": 56,
+      "weight_kg": 85.34,
+      "height_cm": 153,
+      "serum_creatinine_mg_dl": 0.64,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "ATORVA_20",
+      "name": "阿托伐他汀",
+      "atc_code": "C10AA05",
+      "category": "cardiovascular",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0195",
+    "patient_hash": "p_00c3aabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "VANCO_1G",
+    "dose": {
+      "value": 1351.54,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-27T04:38:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00c3aabbccddeeff",
+      "age": 52,
+      "weight_kg": 50.58,
+      "height_cm": 163,
+      "serum_creatinine_mg_dl": 0.98,
+      "renal_function": "moderate",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "VANCO_1G",
+      "name": "万古霉素",
+      "atc_code": "J01XA01",
+      "category": "antimicrobial",
+      "severity": "critical",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0196",
+    "patient_hash": "p_00c4aabbccddeeff",
+    "department": "INFECTIOUS",
+    "drug_code": "AMOX_500",
+    "dose": {
+      "value": 707.38,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-28T05:45:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00c4aabbccddeeff",
+      "age": 22,
+      "weight_kg": 70.39,
+      "height_cm": 158,
+      "serum_creatinine_mg_dl": 1.33,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "AMOX_500",
+      "name": "阿莫西林胶囊",
+      "atc_code": "J01CA04",
+      "category": "antimicrobial",
+      "severity": "low",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0197",
+    "patient_hash": "p_00c5aabbccddeeff",
+    "department": "INFECTIOUS",
+    "drug_code": "VANCO_1G",
+    "dose": {
+      "value": 1933.71,
+      "unit": "g",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-01T06:52:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00c5aabbccddeeff",
+      "age": 70,
+      "weight_kg": 47.77,
+      "height_cm": 182,
+      "serum_creatinine_mg_dl": 1.17,
+      "renal_function": "severe",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "VANCO_1G",
+      "name": "万古霉素",
+      "atc_code": "J01XA01",
+      "category": "antimicrobial",
+      "severity": "critical",
+      "dose_unit": "g"
+    }
+  },
+  {
+    "id": "ORD_0198",
+    "patient_hash": "p_00c6aabbccddeeff",
+    "department": "SURGERY",
+    "drug_code": "AZITHRO_500",
+    "dose": {
+      "value": 1461.18,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-02T07:59:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00c6aabbccddeeff",
+      "age": 50,
+      "weight_kg": 57.36,
+      "height_cm": 175,
+      "serum_creatinine_mg_dl": 0.96,
+      "renal_function": "normal",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "AZITHRO_500",
+      "name": "阿奇霉素分散片",
+      "atc_code": "J01FA10",
+      "category": "antimicrobial",
+      "severity": "moderate",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0199",
+    "patient_hash": "p_00c7aabbccddeeff",
+    "department": "CARDIOLOGY",
+    "drug_code": "MYCOPHEN_500",
+    "dose": {
+      "value": 1186.32,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-03T08:06:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00c7aabbccddeeff",
+      "age": 31,
+      "weight_kg": 71.49,
+      "height_cm": 168,
+      "serum_creatinine_mg_dl": 0.75,
+      "renal_function": "mild",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "MYCOPHEN_500",
+      "name": "吗替麦考酚酯",
+      "atc_code": "L04AA06",
+      "category": "immunosuppressant",
+      "severity": "high",
+      "dose_unit": "mg"
+    }
+  },
+  {
+    "id": "ORD_0200",
+    "patient_hash": "p_00c8aabbccddeeff",
+    "department": "INTERNAL",
+    "drug_code": "CYCLO_500",
+    "dose": {
+      "value": 1975.88,
+      "unit": "mg",
+      "per": "dose"
+    },
+    "payer": "self",
+    "ts": "2026-05-04T09:13:00.000Z",
+    "patient_ctx": {
+      "patient_hash": "p_00c8aabbccddeeff",
+      "age": 25,
+      "weight_kg": 64.19,
+      "height_cm": 161,
+      "serum_creatinine_mg_dl": 0.83,
+      "renal_function": "mild",
+      "hepatic_function": "A",
+      "pregnancy": false,
+      "allergy": [],
+      "history": []
+    },
+    "drug": {
+      "code": "CYCLO_500",
+      "name": "环磷酰胺",
+      "atc_code": "L01AA01",
+      "category": "antineoplastic",
+      "severity": "critical",
+      "dose_unit": "mg"
+    }
+  }
+]

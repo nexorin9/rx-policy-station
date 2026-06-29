@@ -1,0 +1,72 @@
+[
+  {
+    "code": "ICU",
+    "name": "重症医学科",
+    "level": "tertiary",
+    "category": "icu",
+    "insurance_level": "A"
+  },
+  {
+    "code": "INTERNAL",
+    "name": "内科",
+    "level": "tertiary",
+    "category": "internal",
+    "insurance_level": "A"
+  },
+  {
+    "code": "SURGERY",
+    "name": "外科",
+    "level": "tertiary",
+    "category": "surgery",
+    "insurance_level": "A"
+  },
+  {
+    "code": "OBSTETRICS",
+    "name": "产科",
+    "level": "tertiary",
+    "category": "obstetrics",
+    "insurance_level": "A"
+  },
+  {
+    "code": "PEDIATRICS",
+    "name": "儿科",
+    "level": "tertiary",
+    "category": "pediatrics",
+    "insurance_level": "A"
+  },
+  {
+    "code": "EMERGENCY",
+    "name": "急诊科",
+    "level": "tertiary",
+    "category": "emergency",
+    "insurance_level": "A"
+  },
+  {
+    "code": "INFECTIOUS",
+    "name": "感染科",
+    "level": "tertiary",
+    "category": "infectious",
+    "insurance_level": "A"
+  },
+  {
+    "code": "ONCOLOGY",
+    "name": "肿瘤科",
+    "level": "tertiary",
+    "category": "oncology",
+    "insurance_level": "A"
+  },
+  {
+    "code": "NEPHROLOGY",
+    "name": "肾内科",
+    "level": "tertiary",
+    "category": "nephrology",
+    "insurance_level": "A"
+  },
+  {
+    "code": "CARDIOLOGY",
+    "name": "心内科",
+    "level": "tertiary",
+    "category": "cardiology",
+    "insurance_level": "A"
+  }
+]

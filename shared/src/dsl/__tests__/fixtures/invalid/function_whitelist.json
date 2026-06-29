@@ -1,0 +1,11 @@
+{
+  "version": "v0.1.0",
+  "functions": [
+    {
+      "name": "evil_eval",
+      "description": "意图执行任意代码（白名单外函数）",
+      "params": [],
+      "returns": "boolean"
+    }
+  ]
+}

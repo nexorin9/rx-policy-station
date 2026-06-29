@@ -1,0 +1,25 @@
+{
+  "id": "R0002",
+  "name": "演示：含 typecheck 错误的规则（未知函数 + 未知变量）",
+  "description": "故意构造多条 typecheck 错误供 rxpc validate 报错测试",
+  "category": "dose_limit",
+  "severity": "block",
+  "when": {
+    "and": [
+      { "==": [{ "var": "drug.code" }, "AMX"] },
+      { ">": [{ "var": "dose.value" }, 500] },
+      { "call": "secret_function", "args": [{ "var": "patient.unknown_field" }] }
+    ]
+  },
+  "then": {
+    "verdict": "block",
+    "message_template": "rule fired"
+  },
+  "target_codes": ["AMX_500"],
+  "target_departments": ["INTERNAL"],
+  "effective_from": "2026-01-01T00:00:00Z",
+  "effective_to": "2026-12-31T23:59:59Z",
+  "requires_signoff": true,
+  "knowledge_source": "meikang",
+  "knowledge_version": "v3.2.1"
+}

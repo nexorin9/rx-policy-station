@@ -1,0 +1,104 @@
+# rx-policy-station · docker-compose
+# 本地端到端：postgres + backend + frontend + mock-adapter + 健康检查
+# 启动: docker compose up -d
+# 校验: docker compose config
+# 注意: Docker 不可用时，可直接 npm run dev:* 起服务（参见 README quickstart）
+
+name: rx-policy-station
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: rxps-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-rx_policy_station}
+      POSTGRES_USER: ${POSTGRES_USER:-rxps}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-rxps_stub_password}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - rxps-pgdata:/var/lib/postgresql/data
+      - ./backend/migrations:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-rxps} -d ${POSTGRES_DB:-rx_policy_station}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+      start_period: 10s
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: rxps-backend
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      NODE_ENV: ${NODE_ENV:-development}
+      BACKEND_PORT: ${BACKEND_PORT:-4010}
+      BACKEND_HOST: 0.0.0.0
+      DATABASE_URL: postgresql://${POSTGRES_USER:-rxps}:${POSTGRES_PASSWORD:-rxps_stub_password}@postgres:5432/${POSTGRES_DB:-rx_policy_station}
+      ADAPTER_TOKEN: ${ADAPTER_TOKEN:-stub}
+      LLM_PROVIDER: ${LLM_PROVIDER:-stub}
+    ports:
+      - "${BACKEND_PORT:-4010}:4010"
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "--quiet", "http://127.0.0.1:4010/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 15s
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: rxps-frontend
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_started
+    environment:
+      VITE_API_BASE: http://backend:4010
+    ports:
+      - "${FRONTEND_PORT:-4012}:4012"
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "--quiet", "http://127.0.0.1:4012/"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 10s
+
+  mock-adapter:
+    build:
+      context: ./mock-adapter
+      dockerfile: Dockerfile
+    container_name: rxps-mock-adapter
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_started
+    environment:
+      NODE_ENV: ${NODE_ENV:-development}
+      ADAPTER_PORT: ${ADAPTER_PORT:-4011}
+      ADAPTER_TOKEN: ${ADAPTER_TOKEN:-stub}
+      BACKEND_URL: http://backend:4010
+    ports:
+      - "${ADAPTER_PORT:-4011}:4011"
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "--quiet", "http://127.0.0.1:4011/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 10s
+
+volumes:
+  rxps-pgdata:
+    driver: local
+
+networks:
+  default:
+    name: rxps-net

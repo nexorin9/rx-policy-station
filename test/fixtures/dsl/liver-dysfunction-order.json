@@ -1,0 +1,15 @@
+{
+  "order_id": "ORD-0001",
+  "drug_code": "CEF_OPERAZONE",
+  "dose": 2,
+  "unit": "g",
+  "department_code": "INTERNAL",
+  "age": 58,
+  "weight": 65,
+  "serum_creatinine": 1.0,
+  "renal_function": "normal",
+  "hepatic_function": "C",
+  "pregnancy": false,
+  "allergy": [],
+  "history": ["cirrhosis"]
+}

@@ -1,0 +1,1958 @@
+[
+  {
+    "id": "R0001",
+    "name": "肝功能不全患者禁用头孢哌酮",
+    "description": "肝功能不全患者禁用头孢哌酮（自动生成样例）",
+    "category": "special_population",
+    "severity": "block",
+    "when": {
+      "and": [
+        {
+          "op": "==",
+          "left": {
+            "var": "drug.code"
+          },
+          "right": "CEF_OPERAZONE"
+        },
+        {
+          "op": "in",
+          "left": {
+            "var": "patient.hepatic_function"
+          },
+          "right": [
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    "then": {
+      "verdict": "block",
+      "message_template": "肝功能不全患者禁用头孢哌酮（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "CEF_OPERAZONE"
+    ],
+    "target_departments": [
+      "ICU",
+      "INTERNAL",
+      "INFECTIOUS"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": true,
+    "knowledge_source": "meikang",
+    "knowledge_version": "v3.2.1",
+    "tags": [
+      "肝功能",
+      "抗菌药",
+      "头孢"
+    ]
+  },
+  {
+    "id": "R0002",
+    "name": "重度肾功能不全患者万古霉素剂量下调",
+    "description": "重度肾功能不全患者万古霉素剂量下调（自动生成样例）",
+    "category": "special_population",
+    "severity": "warn",
+    "when": {
+      "and": [
+        {
+          "op": "==",
+          "left": {
+            "var": "drug.code"
+          },
+          "right": "VANCO_1G"
+        },
+        {
+          "op": "==",
+          "left": {
+            "var": "patient.renal_function"
+          },
+          "right": "severe"
+        }
+      ]
+    },
+    "then": {
+      "verdict": "warn",
+      "message_template": "重度肾功能不全患者万古霉素剂量下调（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "VANCO_1G"
+    ],
+    "target_departments": [
+      "ICU",
+      "NEPHROLOGY",
+      "INTERNAL"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "meikang",
+    "knowledge_version": "v3.2.1",
+    "tags": [
+      "肾功能",
+      "万古霉素"
+    ]
+  },
+  {
+    "id": "R0003",
+    "name": "妊娠期患者禁用阿司匹林",
+    "description": "妊娠期患者禁用阿司匹林（自动生成样例）",
+    "category": "special_population",
+    "severity": "block",
+    "when": {
+      "and": [
+        {
+          "op": "==",
+          "left": {
+            "var": "drug.code"
+          },
+          "right": "ASPIRIN_100"
+        },
+        {
+          "op": "==",
+          "left": {
+            "var": "patient.pregnancy"
+          },
+          "right": true
+        }
+      ]
+    },
+    "then": {
+      "verdict": "block",
+      "message_template": "妊娠期患者禁用阿司匹林（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "ASPIRIN_100"
+    ],
+    "target_departments": [
+      "OBSTETRICS",
+      "INTERNAL"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": true,
+    "knowledge_source": "datong",
+    "knowledge_version": "v2.8.0",
+    "tags": [
+      "妊娠",
+      "阿司匹林"
+    ]
+  },
+  {
+    "id": "R0004",
+    "name": "青霉素过敏患者禁用青霉素类",
+    "description": "青霉素过敏患者禁用青霉素类（自动生成样例）",
+    "category": "special_population",
+    "severity": "block",
+    "when": {
+      "and": [
+        {
+          "op": "==",
+          "left": {
+            "var": "drug.code"
+          },
+          "right": "PEN_G"
+        }
+      ]
+    },
+    "then": {
+      "verdict": "block",
+      "message_template": "青霉素过敏患者禁用青霉素类（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "PEN_G"
+    ],
+    "target_departments": [
+      "ICU",
+      "INTERNAL",
+      "SURGERY",
+      "OBSTETRICS",
+      "PEDIATRICS",
+      "EMERGENCY",
+      "INFECTIOUS",
+      "ONCOLOGY",
+      "NEPHROLOGY",
+      "CARDIOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": true,
+    "knowledge_source": "meikang",
+    "knowledge_version": "v3.2.1",
+    "tags": [
+      "过敏",
+      "青霉素"
+    ]
+  },
+  {
+    "id": "R0005",
+    "name": "重度肾功能不全患者避免阿托伐他汀",
+    "description": "重度肾功能不全患者避免阿托伐他汀（自动生成样例）",
+    "category": "special_population",
+    "severity": "warn",
+    "when": {
+      "and": [
+        {
+          "op": "==",
+          "left": {
+            "var": "drug.code"
+          },
+          "right": "ATORVA_20"
+        },
+        {
+          "op": "in",
+          "left": {
+            "var": "patient.renal_function"
+          },
+          "right": [
+            "severe",
+            "esrd"
+          ]
+        }
+      ]
+    },
+    "then": {
+      "verdict": "warn",
+      "message_template": "重度肾功能不全患者避免阿托伐他汀（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "ATORVA_20"
+    ],
+    "target_departments": [
+      "CARDIOLOGY",
+      "INTERNAL",
+      "NEPHROLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "datong",
+    "knowledge_version": "v2.8.0",
+    "tags": [
+      "肾功能",
+      "他汀"
+    ]
+  },
+  {
+    "id": "R0006",
+    "name": "肝功能不全患者顺铂剂量下调",
+    "description": "肝功能不全患者顺铂剂量下调（自动生成样例）",
+    "category": "special_population",
+    "severity": "warn",
+    "when": {
+      "and": [
+        {
+          "op": "==",
+          "left": {
+            "var": "drug.code"
+          },
+          "right": "CISPLATIN_50"
+        },
+        {
+          "op": "==",
+          "left": {
+            "var": "patient.hepatic_function"
+          },
+          "right": "C"
+        }
+      ]
+    },
+    "then": {
+      "verdict": "warn",
+      "message_template": "肝功能不全患者顺铂剂量下调（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "CISPLATIN_50"
+    ],
+    "target_departments": [
+      "ONCOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "national",
+    "knowledge_version": "v1.5.2",
+    "tags": [
+      "肝功能",
+      "化疗"
+    ]
+  },
+  {
+    "id": "R0007",
+    "name": "儿童避免布洛芬",
+    "description": "儿童避免布洛芬（自动生成样例）",
+    "category": "special_population",
+    "severity": "info",
+    "when": {
+      "and": [
+        {
+          "op": "==",
+          "left": {
+            "var": "drug.code"
+          },
+          "right": "IBUPROFEN_400"
+        },
+        {
+          "op": "<",
+          "left": {
+            "var": "patient.age"
+          },
+          "right": 6
+        }
+      ]
+    },
+    "then": {
+      "verdict": "info",
+      "message_template": "儿童避免布洛芬（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "IBUPROFEN_400"
+    ],
+    "target_departments": [
+      "PEDIATRICS"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "winning",
+    "knowledge_version": "v4.1.0",
+    "tags": [
+      "儿童",
+      "解热镇痛"
+    ]
+  },
+  {
+    "id": "R0008",
+    "name": "妊娠期华法林禁忌",
+    "description": "妊娠期华法林禁忌（自动生成样例）",
+    "category": "special_population",
+    "severity": "block",
+    "when": {
+      "and": [
+        {
+          "op": "==",
+          "left": {
+            "var": "drug.code"
+          },
+          "right": "WARF_3"
+        },
+        {
+          "op": "==",
+          "left": {
+            "var": "patient.pregnancy"
+          },
+          "right": true
+        }
+      ]
+    },
+    "then": {
+      "verdict": "block",
+      "message_template": "妊娠期华法林禁忌（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "WARF_3"
+    ],
+    "target_departments": [
+      "OBSTETRICS",
+      "CARDIOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": true,
+    "knowledge_source": "meikang",
+    "knowledge_version": "v3.2.1",
+    "tags": [
+      "妊娠",
+      "抗凝"
+    ]
+  },
+  {
+    "id": "R0009",
+    "name": "妊娠早期甲硝唑慎用",
+    "description": "妊娠早期甲硝唑慎用（自动生成样例）",
+    "category": "special_population",
+    "severity": "warn",
+    "when": {
+      "and": [
+        {
+          "op": "==",
+          "left": {
+            "var": "drug.code"
+          },
+          "right": "METRONID_500"
+        },
+        {
+          "op": "==",
+          "left": {
+            "var": "patient.pregnancy"
+          },
+          "right": true
+        },
+        {
+          "op": "<=",
+          "left": {
+            "var": "patient.trimester"
+          },
+          "right": 1
+        }
+      ]
+    },
+    "then": {
+      "verdict": "warn",
+      "message_template": "妊娠早期甲硝唑慎用（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "METRONID_500"
+    ],
+    "target_departments": [
+      "OBSTETRICS",
+      "INFECTIOUS"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "datong",
+    "knowledge_version": "v2.8.0",
+    "tags": [
+      "妊娠",
+      "抗菌药"
+    ]
+  },
+  {
+    "id": "R0010",
+    "name": "肝功能不全环磷酰胺减量",
+    "description": "肝功能不全环磷酰胺减量（自动生成样例）",
+    "category": "special_population",
+    "severity": "warn",
+    "when": {
+      "and": [
+        {
+          "op": "==",
+          "left": {
+            "var": "drug.code"
+          },
+          "right": "CYCLO_500"
+        },
+        {
+          "op": "in",
+          "left": {
+            "var": "patient.hepatic_function"
+          },
+          "right": [
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    "then": {
+      "verdict": "warn",
+      "message_template": "肝功能不全环磷酰胺减量（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "CYCLO_500"
+    ],
+    "target_departments": [
+      "ONCOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "national",
+    "knowledge_version": "v1.5.2",
+    "tags": [
+      "肝功能",
+      "化疗"
+    ]
+  },
+  {
+    "id": "R0011",
+    "name": "万古霉素仅限 ICU / 感染科使用",
+    "description": "万古霉素仅限 ICU / 感染科使用（自动生成样例）",
+    "category": "antimicrobial_stewardship",
+    "severity": "warn",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "VANCO_1G"
+    },
+    "then": {
+      "verdict": "warn",
+      "message_template": "万古霉素仅限 ICU / 感染科使用（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "VANCO_1G"
+    ],
+    "target_departments": [
+      "ICU",
+      "INFECTIOUS",
+      "NEPHROLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "meikang",
+    "knowledge_version": "v3.2.1",
+    "tags": [
+      "抗菌药分级"
+    ]
+  },
+  {
+    "id": "R0012",
+    "name": "美罗培南需主任审批",
+    "description": "美罗培南需主任审批（自动生成样例）",
+    "category": "antimicrobial_stewardship",
+    "severity": "block",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "MEROPENEM_500"
+    },
+    "then": {
+      "verdict": "block",
+      "message_template": "美罗培南需主任审批（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "MEROPENEM_500"
+    ],
+    "target_departments": [
+      "ICU",
+      "INTERNAL",
+      "SURGERY",
+      "OBSTETRICS",
+      "PEDIATRICS",
+      "EMERGENCY",
+      "INFECTIOUS",
+      "ONCOLOGY",
+      "NEPHROLOGY",
+      "CARDIOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": true,
+    "knowledge_source": "meikang",
+    "knowledge_version": "v3.2.1",
+    "tags": [
+      "抗菌药分级",
+      "碳青霉烯"
+    ]
+  },
+  {
+    "id": "R0013",
+    "name": "头孢曲松与含钙溶液禁忌",
+    "description": "头孢曲松与含钙溶液禁忌（自动生成样例）",
+    "category": "antimicrobial_stewardship",
+    "severity": "block",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "CEFTRIAX_1G"
+    },
+    "then": {
+      "verdict": "block",
+      "message_template": "头孢曲松与含钙溶液禁忌（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "CEFTRIAX_1G"
+    ],
+    "target_departments": [
+      "ICU",
+      "PEDIATRICS",
+      "INTERNAL"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": true,
+    "knowledge_source": "meikang",
+    "knowledge_version": "v3.2.1",
+    "tags": [
+      "配伍",
+      "头孢"
+    ]
+  },
+  {
+    "id": "R0014",
+    "name": "阿莫西林皮试阳性禁用",
+    "description": "阿莫西林皮试阳性禁用（自动生成样例）",
+    "category": "antimicrobial_stewardship",
+    "severity": "block",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "AMOX_500"
+    },
+    "then": {
+      "verdict": "block",
+      "message_template": "阿莫西林皮试阳性禁用（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "AMOX_500"
+    ],
+    "target_departments": [
+      "ICU",
+      "INTERNAL",
+      "SURGERY",
+      "OBSTETRICS",
+      "PEDIATRICS",
+      "EMERGENCY",
+      "INFECTIOUS",
+      "ONCOLOGY",
+      "NEPHROLOGY",
+      "CARDIOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": true,
+    "knowledge_source": "meikang",
+    "knowledge_version": "v3.2.1",
+    "tags": [
+      "皮试",
+      "青霉素"
+    ]
+  },
+  {
+    "id": "R0015",
+    "name": "左氧氟沙星 ≥ 65 岁慎用",
+    "description": "左氧氟沙星 ≥ 65 岁慎用（自动生成样例）",
+    "category": "antimicrobial_stewardship",
+    "severity": "warn",
+    "when": {
+      "and": [
+        {
+          "op": "==",
+          "left": {
+            "var": "drug.code"
+          },
+          "right": "LEVOFLOX_500"
+        },
+        {
+          "op": ">=",
+          "left": {
+            "var": "patient.age"
+          },
+          "right": 65
+        }
+      ]
+    },
+    "then": {
+      "verdict": "warn",
+      "message_template": "左氧氟沙星 ≥ 65 岁慎用（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "LEVOFLOX_500"
+    ],
+    "target_departments": [
+      "INTERNAL",
+      "ICU",
+      "INFECTIOUS"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "datong",
+    "knowledge_version": "v2.8.0",
+    "tags": [
+      "老年人",
+      "喹诺酮"
+    ]
+  },
+  {
+    "id": "R0016",
+    "name": "环丙沙星儿科避免",
+    "description": "环丙沙星儿科避免（自动生成样例）",
+    "category": "antimicrobial_stewardship",
+    "severity": "warn",
+    "when": {
+      "and": [
+        {
+          "op": "==",
+          "left": {
+            "var": "drug.code"
+          },
+          "right": "CIPRO_500"
+        },
+        {
+          "op": "<",
+          "left": {
+            "var": "patient.age"
+          },
+          "right": 18
+        }
+      ]
+    },
+    "then": {
+      "verdict": "warn",
+      "message_template": "环丙沙星儿科避免（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "CIPRO_500"
+    ],
+    "target_departments": [
+      "PEDIATRICS"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "datong",
+    "knowledge_version": "v2.8.0",
+    "tags": [
+      "儿科",
+      "喹诺酮"
+    ]
+  },
+  {
+    "id": "R0017",
+    "name": "阿奇霉素餐前服用",
+    "description": "阿奇霉素餐前服用（自动生成样例）",
+    "category": "antimicrobial_stewardship",
+    "severity": "info",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "AZITHRO_500"
+    },
+    "then": {
+      "verdict": "info",
+      "message_template": "阿奇霉素餐前服用（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "AZITHRO_500"
+    ],
+    "target_departments": [
+      "ICU",
+      "INTERNAL",
+      "SURGERY",
+      "OBSTETRICS",
+      "PEDIATRICS",
+      "EMERGENCY",
+      "INFECTIOUS",
+      "ONCOLOGY",
+      "NEPHROLOGY",
+      "CARDIOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "meikang",
+    "knowledge_version": "v3.2.1",
+    "tags": [
+      "服药时间"
+    ]
+  },
+  {
+    "id": "R0018",
+    "name": "碳青霉烯类需会诊单",
+    "description": "碳青霉烯类需会诊单（自动生成样例）",
+    "category": "antimicrobial_stewardship",
+    "severity": "block",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "MEROPENEM_500"
+    },
+    "then": {
+      "verdict": "block",
+      "message_template": "碳青霉烯类需会诊单（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "MEROPENEM_500"
+    ],
+    "target_departments": [
+      "SURGERY",
+      "EMERGENCY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": true,
+    "knowledge_source": "meikang",
+    "knowledge_version": "v3.2.1",
+    "tags": [
+      "会诊",
+      "碳青霉烯"
+    ]
+  },
+  {
+    "id": "R0019",
+    "name": "万古霉素 TDM 监测",
+    "description": "万古霉素 TDM 监测（自动生成样例）",
+    "category": "antimicrobial_stewardship",
+    "severity": "info",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "VANCO_1G"
+    },
+    "then": {
+      "verdict": "info",
+      "message_template": "万古霉素 TDM 监测（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "VANCO_1G"
+    ],
+    "target_departments": [
+      "ICU",
+      "INFECTIOUS"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "meikang",
+    "knowledge_version": "v3.2.1",
+    "tags": [
+      "TDM"
+    ]
+  },
+  {
+    "id": "R0020",
+    "name": "甲硝唑避酒提示",
+    "description": "甲硝唑避酒提示（自动生成样例）",
+    "category": "antimicrobial_stewardship",
+    "severity": "info",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "METRONID_500"
+    },
+    "then": {
+      "verdict": "info",
+      "message_template": "甲硝唑避酒提示（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "METRONID_500"
+    ],
+    "target_departments": [
+      "ICU",
+      "INTERNAL",
+      "SURGERY",
+      "OBSTETRICS",
+      "PEDIATRICS",
+      "EMERGENCY",
+      "INFECTIOUS",
+      "ONCOLOGY",
+      "NEPHROLOGY",
+      "CARDIOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "datong",
+    "knowledge_version": "v2.8.0",
+    "tags": [
+      "双硫仑"
+    ]
+  },
+  {
+    "id": "R0021",
+    "name": "头孢哌酮不可与乳酸林格配伍",
+    "description": "头孢哌酮不可与乳酸林格配伍（自动生成样例）",
+    "category": "solvent",
+    "severity": "block",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "CEF_OPERAZONE"
+    },
+    "then": {
+      "verdict": "block",
+      "message_template": "头孢哌酮不可与乳酸林格配伍（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "CEF_OPERAZONE"
+    ],
+    "target_departments": [
+      "ICU",
+      "INTERNAL",
+      "SURGERY",
+      "OBSTETRICS",
+      "PEDIATRICS",
+      "EMERGENCY",
+      "INFECTIOUS",
+      "ONCOLOGY",
+      "NEPHROLOGY",
+      "CARDIOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": true,
+    "knowledge_source": "meikang",
+    "knowledge_version": "v3.2.1",
+    "tags": [
+      "配伍",
+      "溶媒"
+    ]
+  },
+  {
+    "id": "R0022",
+    "name": "顺铂需生理盐水稀释",
+    "description": "顺铂需生理盐水稀释（自动生成样例）",
+    "category": "solvent",
+    "severity": "warn",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "CISPLATIN_50"
+    },
+    "then": {
+      "verdict": "warn",
+      "message_template": "顺铂需生理盐水稀释（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "CISPLATIN_50"
+    ],
+    "target_departments": [
+      "ONCOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "national",
+    "knowledge_version": "v1.5.2",
+    "tags": [
+      "溶媒"
+    ]
+  },
+  {
+    "id": "R0023",
+    "name": "紫杉醇需 5% GS",
+    "description": "紫杉醇需 5% GS（自动生成样例）",
+    "category": "solvent",
+    "severity": "warn",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "PACLITAX_300"
+    },
+    "then": {
+      "verdict": "warn",
+      "message_template": "紫杉醇需 5% GS（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "PACLITAX_300"
+    ],
+    "target_departments": [
+      "ONCOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "national",
+    "knowledge_version": "v1.5.2",
+    "tags": [
+      "溶媒"
+    ]
+  },
+  {
+    "id": "R0024",
+    "name": "多柔比星需专用输液管",
+    "description": "多柔比星需专用输液管（自动生成样例）",
+    "category": "solvent",
+    "severity": "warn",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "DOXOR_10"
+    },
+    "then": {
+      "verdict": "warn",
+      "message_template": "多柔比星需专用输液管（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "DOXOR_10"
+    ],
+    "target_departments": [
+      "ONCOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "national",
+    "knowledge_version": "v1.5.2",
+    "tags": [
+      "溶媒"
+    ]
+  },
+  {
+    "id": "R0025",
+    "name": "胰岛素仅 NS 稀释",
+    "description": "胰岛素仅 NS 稀释（自动生成样例）",
+    "category": "solvent",
+    "severity": "block",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "INSULIN_REG"
+    },
+    "then": {
+      "verdict": "block",
+      "message_template": "胰岛素仅 NS 稀释（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "INSULIN_REG"
+    ],
+    "target_departments": [
+      "ICU",
+      "EMERGENCY",
+      "INTERNAL"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": true,
+    "knowledge_source": "meikang",
+    "knowledge_version": "v3.2.1",
+    "tags": [
+      "溶媒",
+      "胰岛素"
+    ]
+  },
+  {
+    "id": "R0026",
+    "name": "甲泼尼龙不可与他克莫司同管",
+    "description": "甲泼尼龙不可与他克莫司同管（自动生成样例）",
+    "category": "solvent",
+    "severity": "warn",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "METHYL_4"
+    },
+    "then": {
+      "verdict": "warn",
+      "message_template": "甲泼尼龙不可与他克莫司同管（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "METHYL_4"
+    ],
+    "target_departments": [
+      "ICU",
+      "NEPHROLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "datong",
+    "knowledge_version": "v2.8.0",
+    "tags": [
+      "配伍"
+    ]
+  },
+  {
+    "id": "R0027",
+    "name": "碘海醇不可混合",
+    "description": "碘海醇不可混合（自动生成样例）",
+    "category": "solvent",
+    "severity": "block",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "IOHEXOL_100"
+    },
+    "then": {
+      "verdict": "block",
+      "message_template": "碘海醇不可混合（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "IOHEXOL_100"
+    ],
+    "target_departments": [
+      "ICU",
+      "INTERNAL",
+      "SURGERY",
+      "OBSTETRICS",
+      "PEDIATRICS",
+      "EMERGENCY",
+      "INFECTIOUS",
+      "ONCOLOGY",
+      "NEPHROLOGY",
+      "CARDIOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": true,
+    "knowledge_source": "winning",
+    "knowledge_version": "v4.1.0",
+    "tags": [
+      "造影剂"
+    ]
+  },
+  {
+    "id": "R0028",
+    "name": "环磷酰胺溶媒用量",
+    "description": "环磷酰胺溶媒用量（自动生成样例）",
+    "category": "solvent",
+    "severity": "info",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "CYCLO_500"
+    },
+    "then": {
+      "verdict": "info",
+      "message_template": "环磷酰胺溶媒用量（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "CYCLO_500"
+    ],
+    "target_departments": [
+      "ONCOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "national",
+    "knowledge_version": "v1.5.2",
+    "tags": [
+      "溶媒"
+    ]
+  },
+  {
+    "id": "R0029",
+    "name": "阿莫西林温水冲服",
+    "description": "阿莫西林温水冲服（自动生成样例）",
+    "category": "solvent",
+    "severity": "info",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "AMOX_500"
+    },
+    "then": {
+      "verdict": "info",
+      "message_template": "阿莫西林温水冲服（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "AMOX_500"
+    ],
+    "target_departments": [
+      "ICU",
+      "INTERNAL",
+      "SURGERY",
+      "OBSTETRICS",
+      "PEDIATRICS",
+      "EMERGENCY",
+      "INFECTIOUS",
+      "ONCOLOGY",
+      "NEPHROLOGY",
+      "CARDIOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "meikang",
+    "knowledge_version": "v3.2.1",
+    "tags": [
+      "溶媒"
+    ]
+  },
+  {
+    "id": "R0030",
+    "name": "万古霉素 ≥ 60min 输注",
+    "description": "万古霉素 ≥ 60min 输注（自动生成样例）",
+    "category": "solvent",
+    "severity": "info",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "VANCO_1G"
+    },
+    "then": {
+      "verdict": "info",
+      "message_template": "万古霉素 ≥ 60min 输注（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "VANCO_1G"
+    ],
+    "target_departments": [
+      "ICU",
+      "INFECTIOUS"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "meikang",
+    "knowledge_version": "v3.2.1",
+    "tags": [
+      "输注速率"
+    ]
+  },
+  {
+    "id": "R0031",
+    "name": "对乙酰氨基酚日剂量 ≤ 4g",
+    "description": "对乙酰氨基酚日剂量 ≤ 4g（自动生成样例）",
+    "category": "dose_limit",
+    "severity": "block",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "PARACET_500"
+    },
+    "then": {
+      "verdict": "block",
+      "message_template": "对乙酰氨基酚日剂量 ≤ 4g（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "PARACET_500"
+    ],
+    "target_departments": [
+      "ICU",
+      "INTERNAL",
+      "SURGERY",
+      "OBSTETRICS",
+      "PEDIATRICS",
+      "EMERGENCY",
+      "INFECTIOUS",
+      "ONCOLOGY",
+      "NEPHROLOGY",
+      "CARDIOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": true,
+    "knowledge_source": "meikang",
+    "knowledge_version": "v3.2.1",
+    "tags": [
+      "剂量上限"
+    ]
+  },
+  {
+    "id": "R0032",
+    "name": "布洛芬单次 ≤ 800mg",
+    "description": "布洛芬单次 ≤ 800mg（自动生成样例）",
+    "category": "dose_limit",
+    "severity": "warn",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "IBUPROFEN_400"
+    },
+    "then": {
+      "verdict": "warn",
+      "message_template": "布洛芬单次 ≤ 800mg（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "IBUPROFEN_400"
+    ],
+    "target_departments": [
+      "ICU",
+      "INTERNAL",
+      "SURGERY",
+      "OBSTETRICS",
+      "PEDIATRICS",
+      "EMERGENCY",
+      "INFECTIOUS",
+      "ONCOLOGY",
+      "NEPHROLOGY",
+      "CARDIOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "datong",
+    "knowledge_version": "v2.8.0",
+    "tags": [
+      "剂量上限"
+    ]
+  },
+  {
+    "id": "R0033",
+    "name": "阿托伐他汀日剂量 ≤ 80mg",
+    "description": "阿托伐他汀日剂量 ≤ 80mg（自动生成样例）",
+    "category": "dose_limit",
+    "severity": "warn",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "ATORVA_20"
+    },
+    "then": {
+      "verdict": "warn",
+      "message_template": "阿托伐他汀日剂量 ≤ 80mg（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "ATORVA_20"
+    ],
+    "target_departments": [
+      "CARDIOLOGY",
+      "INTERNAL"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "datong",
+    "knowledge_version": "v2.8.0",
+    "tags": [
+      "剂量上限"
+    ]
+  },
+  {
+    "id": "R0034",
+    "name": "地高辛日剂量 ≤ 0.5mg",
+    "description": "地高辛日剂量 ≤ 0.5mg（自动生成样例）",
+    "category": "dose_limit",
+    "severity": "block",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "DIGOX_025"
+    },
+    "then": {
+      "verdict": "block",
+      "message_template": "地高辛日剂量 ≤ 0.5mg（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "DIGOX_025"
+    ],
+    "target_departments": [
+      "CARDIOLOGY",
+      "ICU"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": true,
+    "knowledge_source": "meikang",
+    "knowledge_version": "v3.2.1",
+    "tags": [
+      "剂量上限",
+      "高警示"
+    ]
+  },
+  {
+    "id": "R0035",
+    "name": "华法林 INR 监测",
+    "description": "华法林 INR 监测（自动生成样例）",
+    "category": "dose_limit",
+    "severity": "info",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "WARF_3"
+    },
+    "then": {
+      "verdict": "info",
+      "message_template": "华法林 INR 监测（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "WARF_3"
+    ],
+    "target_departments": [
+      "CARDIOLOGY",
+      "INTERNAL"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "meikang",
+    "knowledge_version": "v3.2.1",
+    "tags": [
+      "INR"
+    ]
+  },
+  {
+    "id": "R0036",
+    "name": "甲泼尼龙日剂量 ≤ 80mg",
+    "description": "甲泼尼龙日剂量 ≤ 80mg（自动生成样例）",
+    "category": "dose_limit",
+    "severity": "warn",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "METHYL_4"
+    },
+    "then": {
+      "verdict": "warn",
+      "message_template": "甲泼尼龙日剂量 ≤ 80mg（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "METHYL_4"
+    ],
+    "target_departments": [
+      "ICU",
+      "INTERNAL",
+      "SURGERY",
+      "OBSTETRICS",
+      "PEDIATRICS",
+      "EMERGENCY",
+      "INFECTIOUS",
+      "ONCOLOGY",
+      "NEPHROLOGY",
+      "CARDIOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "datong",
+    "knowledge_version": "v2.8.0",
+    "tags": [
+      "剂量上限"
+    ]
+  },
+  {
+    "id": "R0037",
+    "name": "泼尼松长期使用监测",
+    "description": "泼尼松长期使用监测（自动生成样例）",
+    "category": "dose_limit",
+    "severity": "info",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "PREDNIS_5"
+    },
+    "then": {
+      "verdict": "info",
+      "message_template": "泼尼松长期使用监测（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "PREDNIS_5"
+    ],
+    "target_departments": [
+      "ICU",
+      "INTERNAL",
+      "SURGERY",
+      "OBSTETRICS",
+      "PEDIATRICS",
+      "EMERGENCY",
+      "INFECTIOUS",
+      "ONCOLOGY",
+      "NEPHROLOGY",
+      "CARDIOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "meikang",
+    "knowledge_version": "v3.2.1",
+    "tags": [
+      "长期用药"
+    ]
+  },
+  {
+    "id": "R0038",
+    "name": "吗替麦考酚酯血药浓度监测",
+    "description": "吗替麦考酚酯血药浓度监测（自动生成样例）",
+    "category": "dose_limit",
+    "severity": "info",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "MYCOPHEN_500"
+    },
+    "then": {
+      "verdict": "info",
+      "message_template": "吗替麦考酚酯血药浓度监测（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "MYCOPHEN_500"
+    ],
+    "target_departments": [
+      "NEPHROLOGY",
+      "SURGERY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "datong",
+    "knowledge_version": "v2.8.0",
+    "tags": [
+      "TDM"
+    ]
+  },
+  {
+    "id": "R0039",
+    "name": "他克莫司空腹服用",
+    "description": "他克莫司空腹服用（自动生成样例）",
+    "category": "dose_limit",
+    "severity": "info",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "TACRO_1"
+    },
+    "then": {
+      "verdict": "info",
+      "message_template": "他克莫司空腹服用（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "TACRO_1"
+    ],
+    "target_departments": [
+      "NEPHROLOGY",
+      "SURGERY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "datong",
+    "knowledge_version": "v2.8.0",
+    "tags": [
+      "服药时间"
+    ]
+  },
+  {
+    "id": "R0040",
+    "name": "奥美拉唑空腹服用",
+    "description": "奥美拉唑空腹服用（自动生成样例）",
+    "category": "dose_limit",
+    "severity": "info",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "OMEPRAZ_20"
+    },
+    "then": {
+      "verdict": "info",
+      "message_template": "奥美拉唑空腹服用（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "OMEPRAZ_20"
+    ],
+    "target_departments": [
+      "ICU",
+      "INTERNAL",
+      "SURGERY",
+      "OBSTETRICS",
+      "PEDIATRICS",
+      "EMERGENCY",
+      "INFECTIOUS",
+      "ONCOLOGY",
+      "NEPHROLOGY",
+      "CARDIOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "meikang",
+    "knowledge_version": "v3.2.1",
+    "tags": [
+      "服药时间"
+    ]
+  },
+  {
+    "id": "R0041",
+    "name": "万古霉素医保限三级医院",
+    "description": "万古霉素医保限三级医院（自动生成样例）",
+    "category": "insurance_restriction",
+    "severity": "warn",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "VANCO_1G"
+    },
+    "then": {
+      "verdict": "warn",
+      "message_template": "万古霉素医保限三级医院（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "VANCO_1G"
+    ],
+    "target_departments": [
+      "ICU",
+      "INTERNAL",
+      "SURGERY",
+      "OBSTETRICS",
+      "PEDIATRICS",
+      "EMERGENCY",
+      "INFECTIOUS",
+      "ONCOLOGY",
+      "NEPHROLOGY",
+      "CARDIOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "national",
+    "knowledge_version": "v1.5.2",
+    "tags": [
+      "医保",
+      "限级"
+    ]
+  },
+  {
+    "id": "R0042",
+    "name": "美罗培南医保限细菌培养阳性",
+    "description": "美罗培南医保限细菌培养阳性（自动生成样例）",
+    "category": "insurance_restriction",
+    "severity": "warn",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "MEROPENEM_500"
+    },
+    "then": {
+      "verdict": "warn",
+      "message_template": "美罗培南医保限细菌培养阳性（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "MEROPENEM_500"
+    ],
+    "target_departments": [
+      "ICU",
+      "INTERNAL",
+      "SURGERY",
+      "OBSTETRICS",
+      "PEDIATRICS",
+      "EMERGENCY",
+      "INFECTIOUS",
+      "ONCOLOGY",
+      "NEPHROLOGY",
+      "CARDIOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "national",
+    "knowledge_version": "v1.5.2",
+    "tags": [
+      "医保",
+      "限病种"
+    ]
+  },
+  {
+    "id": "R0043",
+    "name": "紫杉醇医保限肿瘤诊断",
+    "description": "紫杉醇医保限肿瘤诊断（自动生成样例）",
+    "category": "insurance_restriction",
+    "severity": "block",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "PACLITAX_300"
+    },
+    "then": {
+      "verdict": "block",
+      "message_template": "紫杉醇医保限肿瘤诊断（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "PACLITAX_300"
+    ],
+    "target_departments": [
+      "ONCOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": true,
+    "knowledge_source": "national",
+    "knowledge_version": "v1.5.2",
+    "tags": [
+      "医保",
+      "限病种"
+    ]
+  },
+  {
+    "id": "R0044",
+    "name": "顺铂医保限肿瘤",
+    "description": "顺铂医保限肿瘤（自动生成样例）",
+    "category": "insurance_restriction",
+    "severity": "warn",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "CISPLATIN_50"
+    },
+    "then": {
+      "verdict": "warn",
+      "message_template": "顺铂医保限肿瘤（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "CISPLATIN_50"
+    ],
+    "target_departments": [
+      "ONCOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "national",
+    "knowledge_version": "v1.5.2",
+    "tags": [
+      "医保"
+    ]
+  },
+  {
+    "id": "R0045",
+    "name": "环磷酰胺医保限肿瘤",
+    "description": "环磷酰胺医保限肿瘤（自动生成样例）",
+    "category": "insurance_restriction",
+    "severity": "warn",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "CYCLO_500"
+    },
+    "then": {
+      "verdict": "warn",
+      "message_template": "环磷酰胺医保限肿瘤（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "CYCLO_500"
+    ],
+    "target_departments": [
+      "ONCOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "national",
+    "knowledge_version": "v1.5.2",
+    "tags": [
+      "医保"
+    ]
+  },
+  {
+    "id": "R0046",
+    "name": "他克莫司医保限器官移植",
+    "description": "他克莫司医保限器官移植（自动生成样例）",
+    "category": "insurance_restriction",
+    "severity": "block",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "TACRO_1"
+    },
+    "then": {
+      "verdict": "block",
+      "message_template": "他克莫司医保限器官移植（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "TACRO_1"
+    ],
+    "target_departments": [
+      "NEPHROLOGY",
+      "SURGERY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": true,
+    "knowledge_source": "national",
+    "knowledge_version": "v1.5.2",
+    "tags": [
+      "医保",
+      "限病种"
+    ]
+  },
+  {
+    "id": "R0047",
+    "name": "吗替麦考酚酯医保限移植",
+    "description": "吗替麦考酚酯医保限移植（自动生成样例）",
+    "category": "insurance_restriction",
+    "severity": "warn",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "MYCOPHEN_500"
+    },
+    "then": {
+      "verdict": "warn",
+      "message_template": "吗替麦考酚酯医保限移植（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "MYCOPHEN_500"
+    ],
+    "target_departments": [
+      "NEPHROLOGY",
+      "SURGERY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "national",
+    "knowledge_version": "v1.5.2",
+    "tags": [
+      "医保"
+    ]
+  },
+  {
+    "id": "R0048",
+    "name": "碘海醇医保限影像检查",
+    "description": "碘海醇医保限影像检查（自动生成样例）",
+    "category": "insurance_restriction",
+    "severity": "info",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "IOHEXOL_100"
+    },
+    "then": {
+      "verdict": "info",
+      "message_template": "碘海醇医保限影像检查（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "IOHEXOL_100"
+    ],
+    "target_departments": [
+      "ICU",
+      "INTERNAL",
+      "SURGERY",
+      "OBSTETRICS",
+      "PEDIATRICS",
+      "EMERGENCY",
+      "INFECTIOUS",
+      "ONCOLOGY",
+      "NEPHROLOGY",
+      "CARDIOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "national",
+    "knowledge_version": "v1.5.2",
+    "tags": [
+      "医保"
+    ]
+  },
+  {
+    "id": "R0049",
+    "name": "乳果糖医保限便秘",
+    "description": "乳果糖医保限便秘（自动生成样例）",
+    "category": "insurance_restriction",
+    "severity": "info",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "LACTUL_100"
+    },
+    "then": {
+      "verdict": "info",
+      "message_template": "乳果糖医保限便秘（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "LACTUL_100"
+    ],
+    "target_departments": [
+      "ICU",
+      "INTERNAL",
+      "SURGERY",
+      "OBSTETRICS",
+      "PEDIATRICS",
+      "EMERGENCY",
+      "INFECTIOUS",
+      "ONCOLOGY",
+      "NEPHROLOGY",
+      "CARDIOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "national",
+    "knowledge_version": "v1.5.2",
+    "tags": [
+      "医保"
+    ]
+  },
+  {
+    "id": "R0050",
+    "name": "头孢哌酮医保限细菌培养阳性",
+    "description": "头孢哌酮医保限细菌培养阳性（自动生成样例）",
+    "category": "insurance_restriction",
+    "severity": "warn",
+    "when": {
+      "op": "==",
+      "left": {
+        "var": "drug.code"
+      },
+      "right": "CEF_OPERAZONE"
+    },
+    "then": {
+      "verdict": "warn",
+      "message_template": "头孢哌酮医保限细菌培养阳性（医嘱 ID {{order.id}}，患者 {{patient.patient_hash}}）"
+    },
+    "target_codes": [
+      "CEF_OPERAZONE"
+    ],
+    "target_departments": [
+      "ICU",
+      "INTERNAL",
+      "SURGERY",
+      "OBSTETRICS",
+      "PEDIATRICS",
+      "EMERGENCY",
+      "INFECTIOUS",
+      "ONCOLOGY",
+      "NEPHROLOGY",
+      "CARDIOLOGY"
+    ],
+    "effective_from": "2026-01-01T00:00:00Z",
+    "effective_to": "2026-12-31T23:59:59Z",
+    "requires_signoff": false,
+    "knowledge_source": "national",
+    "knowledge_version": "v1.5.2",
+    "tags": [
+      "医保",
+      "限病种"
+    ]
+  }
+]

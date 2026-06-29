@@ -1,0 +1,136 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://rx-policy-station.local/schema/expr.json",
+  "title": "Expr",
+  "description": "受限 JSONLogic 表达式子集（顶层 key 即节点类型）。",
+  "definitions": {
+    "literal": {
+      "oneOf": [
+        { "type": "string" },
+        { "type": "number" },
+        { "type": "boolean" },
+        { "type": "null" },
+        {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              { "type": "string" },
+              { "type": "number" }
+            ]
+          },
+          "maxItems": 64,
+          "description": "数组字面量：用于 in/!in 操作符右值（白名单列表）"
+        }
+      ]
+    },
+    "var_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["var"],
+      "properties": {
+        "var": {
+          "type": "string",
+          "pattern": "^(drug|drug\\.code|drug\\.category|drug\\.severity|drug\\.atc|dose|dose\\.value|dose\\.unit|dose\\.per|department|department\\.code|department\\.level|department\\.insurance_level|patient|patient\\.age|patient\\.weight_kg|patient\\.renal_function|patient\\.hepatic_function|patient\\.pregnancy|patient\\.trimester|patient\\.serum_creatinine_mg_dl|order|order\\.route|order\\.frequency_per_day|order\\.payer|order\\.encounter_type)$"
+        }
+      }
+    },
+    "fn_call": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["call"],
+      "properties": {
+        "call": {
+          "type": "string",
+          "enum": [
+            "has_allergy",
+            "in_history",
+            "creatinine_clearance",
+            "is_liver_compromised",
+            "is_pregnant",
+            "within_trimester",
+            "within_age_range",
+            "within_department",
+            "is_restricted_drug",
+            "dose_within_period"
+          ]
+        },
+        "args": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              { "$ref": "#/definitions/literal" },
+              { "$ref": "#/definitions/var_ref" }
+            ]
+          },
+          "minItems": 0,
+          "maxItems": 4
+        }
+      }
+    },
+    "op_node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["op", "left", "right"],
+      "properties": {
+        "op": {
+          "type": "string",
+          "enum": ["==", "!=", ">", ">=", "<", "<=", "in", "!in"]
+        },
+        "left": {
+          "oneOf": [
+            { "$ref": "#/definitions/literal" },
+            { "$ref": "#/definitions/var_ref" }
+          ]
+        },
+        "right": {
+          "oneOf": [
+            { "$ref": "#/definitions/literal" },
+            { "$ref": "#/definitions/var_ref" }
+          ]
+        }
+      }
+    },
+    "and_node": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 16,
+      "items": { "$ref": "#" }
+    },
+    "or_node": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 16,
+      "items": { "$ref": "#" }
+    }
+  },
+  "oneOf": [
+    { "$ref": "#/definitions/op_node" },
+    { "$ref": "#/definitions/var_ref" },
+    { "$ref": "#/definitions/fn_call" },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["and"],
+      "properties": {
+        "and": { "$ref": "#/definitions/and_node" }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["or"],
+      "properties": {
+        "or": { "$ref": "#/definitions/or_node" }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["not"],
+      "properties": {
+        "not": { "$ref": "#" }
+      }
+    },
+    { "$ref": "#/definitions/literal" }
+  ]
+}

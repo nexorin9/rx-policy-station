@@ -1,0 +1,93 @@
+{
+  "version": "v0.1.0",
+  "functions": [
+    {
+      "name": "has_allergy",
+      "description": "判断患者是否对给定药品或 ATC 分类过敏（精确匹配 + 分类前缀匹配）",
+      "params": [
+        { "name": "drug_code", "type": "string", "required": false },
+        { "name": "atc_prefix", "type": "string", "required": false }
+      ],
+      "returns": "boolean",
+      "side_effects": "read_patient_ctx"
+    },
+    {
+      "name": "creatinine_clearance",
+      "description": "Cockcroft-Gault 公式估算肌酐清除率（ml/min），返回数值并标记 CKD 分期",
+      "params": [],
+      "returns": "number",
+      "side_effects": "read_patient_ctx"
+    },
+    {
+      "name": "is_liver_compromised",
+      "description": "判断肝功能 Child-Pugh 是否为 B 或 C（compromised = B/C）",
+      "params": [],
+      "returns": "boolean",
+      "side_effects": "read_patient_ctx"
+    },
+    {
+      "name": "is_pregnant",
+      "description": "判断患者是否妊娠",
+      "params": [],
+      "returns": "boolean",
+      "side_effects": "read_patient_ctx"
+    },
+    {
+      "name": "within_trimester",
+      "description": "判断妊娠周数是否在指定 trimester（1/2/3）",
+      "params": [
+        { "name": "trimester", "type": "integer", "required": true }
+      ],
+      "returns": "boolean",
+      "side_effects": "read_patient_ctx"
+    },
+    {
+      "name": "within_age_range",
+      "description": "判断患者年龄是否在 [lo, hi] 区间（含端点）",
+      "params": [
+        { "name": "lo", "type": "integer", "required": true },
+        { "name": "hi", "type": "integer", "required": true }
+      ],
+      "returns": "boolean",
+      "side_effects": "read_patient_ctx"
+    },
+    {
+      "name": "within_department",
+      "description": "判断当前科室编码是否等于给定 code",
+      "params": [
+        { "name": "department_code", "type": "string", "required": true }
+      ],
+      "returns": "boolean",
+      "side_effects": "read_patient_ctx"
+    },
+    {
+      "name": "in_history",
+      "description": "判断指定 ICD-10 编码是否在患者既往史中",
+      "params": [
+        { "name": "history_code", "type": "string", "required": true }
+      ],
+      "returns": "boolean",
+      "side_effects": "read_patient_ctx"
+    },
+    {
+      "name": "is_restricted_drug",
+      "description": "判断药品在指定医保类型下是否受限（限级 / 限病种 / 限医院级别）",
+      "params": [
+        { "name": "payer", "type": "string", "required": true },
+        { "name": "restriction_type", "type": "string", "required": true }
+      ],
+      "returns": "boolean",
+      "side_effects": "read_kb"
+    },
+    {
+      "name": "dose_within_period",
+      "description": "判断当前剂量是否在周期内上限内",
+      "params": [
+        { "name": "dose_value", "type": "number", "required": true },
+        { "name": "period_value", "type": "number", "required": true }
+      ],
+      "returns": "boolean",
+      "side_effects": "read_patient_ctx"
+    }
+  ]
+}

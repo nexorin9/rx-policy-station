@@ -1,0 +1,84 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://rx-policy-station.local/schema/function_whitelist.json",
+  "title": "FunctionWhitelist",
+  "description": "DSL 函数白名单：仅允许在 expr.json 中通过 {call:<name>, args:[...]} 引用；运行时由 shared/src/dsl/functions/index.ts 注册。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["functions"],
+  "properties": {
+    "version": {
+      "type": "string",
+      "pattern": "^v\\d+\\.\\d+\\.\\d+$"
+    },
+    "functions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "params", "returns"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "enum": [
+              "has_allergy",
+              "in_history",
+              "creatinine_clearance",
+              "is_liver_compromised",
+              "is_pregnant",
+              "within_trimester",
+              "within_age_range",
+              "within_department",
+              "is_restricted_drug",
+              "dose_within_period"
+            ]
+          },
+          "description": { "type": "string", "maxLength": 256 },
+          "params": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["name", "type"],
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "enum": [
+                    "drug_code",
+                    "drug_category",
+                    "atc_prefix",
+                    "history_code",
+                    "lo",
+                    "hi",
+                    "trimester",
+                    "department_code",
+                    "payer",
+                    "restriction_type",
+                    "dose_value",
+                    "period_value"
+                  ]
+                },
+                "type": {
+                  "type": "string",
+                  "enum": ["string", "number", "integer", "boolean"]
+                },
+                "required": { "type": "boolean" },
+                "default": {}
+              }
+            }
+          },
+          "returns": {
+            "type": "string",
+            "enum": ["boolean", "number", "string", "object"]
+          },
+          "side_effects": {
+            "type": "string",
+            "enum": ["none", "read_kb", "read_patient_ctx"],
+            "description": "none=无副作用 / read_kb=读知识库 / read_patient_ctx=读患者上下文"
+          }
+        }
+      }
+    }
+  }
+}

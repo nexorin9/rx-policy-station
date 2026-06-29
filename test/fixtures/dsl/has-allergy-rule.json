@@ -1,0 +1,22 @@
+{
+  "id": "R0003",
+  "name": "青霉素过敏患者禁用同 ATC 分类下所有药物",
+  "description": "演示 has_allergy 函数的精确匹配 + ATC 分类前缀匹配",
+  "category": "special_population",
+  "severity": "block",
+  "when": {
+    "call": "has_allergy",
+    "args": [{ "var": "drug.code" }]
+  },
+  "then": {
+    "verdict": "block",
+    "message_template": "{{patient.patient_hash}} 对 {{drug.code}} 过敏，禁止使用"
+  },
+  "target_codes": ["AMOX_500", "AMP_500", "CEF_OPERAZONE"],
+  "target_departments": ["ICU", "INTERNAL"],
+  "effective_from": "2026-01-01T00:00:00Z",
+  "effective_to": "2026-12-31T23:59:59Z",
+  "requires_signoff": true,
+  "knowledge_source": "meikang",
+  "knowledge_version": "v3.2.1"
+}

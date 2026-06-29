@@ -1,0 +1,242 @@
+[
+  {
+    "drug_code": "CEF_OPERAZONE",
+    "name": "头孢哌酮钠舒巴坦钠",
+    "atc_code": "J01DD62",
+    "category": "antimicrobial",
+    "severity": "high",
+    "dose_unit": "g"
+  },
+  {
+    "drug_code": "AMOX_500",
+    "name": "阿莫西林胶囊",
+    "atc_code": "J01CA04",
+    "category": "antimicrobial",
+    "severity": "low",
+    "dose_unit": "mg"
+  },
+  {
+    "drug_code": "CIPRO_500",
+    "name": "环丙沙星片",
+    "atc_code": "J01MA02",
+    "category": "antimicrobial",
+    "severity": "moderate",
+    "dose_unit": "mg"
+  },
+  {
+    "drug_code": "AZITHRO_500",
+    "name": "阿奇霉素分散片",
+    "atc_code": "J01FA10",
+    "category": "antimicrobial",
+    "severity": "moderate",
+    "dose_unit": "mg"
+  },
+  {
+    "drug_code": "VANCO_1G",
+    "name": "万古霉素",
+    "atc_code": "J01XA01",
+    "category": "antimicrobial",
+    "severity": "critical",
+    "dose_unit": "g"
+  },
+  {
+    "drug_code": "MEROPENEM_500",
+    "name": "美罗培南",
+    "atc_code": "J01DH02",
+    "category": "antimicrobial",
+    "severity": "critical",
+    "dose_unit": "g"
+  },
+  {
+    "drug_code": "LEVOFLOX_500",
+    "name": "左氧氟沙星",
+    "atc_code": "J01MA12",
+    "category": "antimicrobial",
+    "severity": "moderate",
+    "dose_unit": "mg"
+  },
+  {
+    "drug_code": "METRONID_500",
+    "name": "甲硝唑",
+    "atc_code": "J01XD01",
+    "category": "antimicrobial",
+    "severity": "moderate",
+    "dose_unit": "mg"
+  },
+  {
+    "drug_code": "PEN_G",
+    "name": "青霉素 G",
+    "atc_code": "J01CE01",
+    "category": "antimicrobial",
+    "severity": "high",
+    "dose_unit": "iu"
+  },
+  {
+    "drug_code": "CEFTRIAX_1G",
+    "name": "头孢曲松钠",
+    "atc_code": "J01DD04",
+    "category": "antimicrobial",
+    "severity": "high",
+    "dose_unit": "g"
+  },
+  {
+    "drug_code": "IBUPROFEN_400",
+    "name": "布洛芬缓释片",
+    "atc_code": "M01AE01",
+    "category": "analgesic_antipyretic",
+    "severity": "low",
+    "dose_unit": "mg"
+  },
+  {
+    "drug_code": "PARACET_500",
+    "name": "对乙酰氨基酚",
+    "atc_code": "N02BE01",
+    "category": "analgesic_antipyretic",
+    "severity": "low",
+    "dose_unit": "mg"
+  },
+  {
+    "drug_code": "ASPIRIN_100",
+    "name": "阿司匹林肠溶片",
+    "atc_code": "B01AC06",
+    "category": "cardiovascular",
+    "severity": "moderate",
+    "dose_unit": "mg"
+  },
+  {
+    "drug_code": "ATORVA_20",
+    "name": "阿托伐他汀",
+    "atc_code": "C10AA05",
+    "category": "cardiovascular",
+    "severity": "moderate",
+    "dose_unit": "mg"
+  },
+  {
+    "drug_code": "METOPROLOL_50",
+    "name": "酒石酸美托洛尔",
+    "atc_code": "C07AB02",
+    "category": "cardiovascular",
+    "severity": "moderate",
+    "dose_unit": "mg"
+  },
+  {
+    "drug_code": "AMLODIP_5",
+    "name": "苯磺酸氨氯地平",
+    "atc_code": "C08CA01",
+    "category": "cardiovascular",
+    "severity": "low",
+    "dose_unit": "mg"
+  },
+  {
+    "drug_code": "CISPLATIN_50",
+    "name": "顺铂注射液",
+    "atc_code": "L01XA01",
+    "category": "antineoplastic",
+    "severity": "critical",
+    "dose_unit": "mg"
+  },
+  {
+    "drug_code": "PACLITAX_300",
+    "name": "紫杉醇",
+    "atc_code": "L01CD01",
+    "category": "antineoplastic",
+    "severity": "critical",
+    "dose_unit": "mg"
+  },
+  {
+    "drug_code": "DOXOR_10",
+    "name": "多柔比星",
+    "atc_code": "L01DB01",
+    "category": "antineoplastic",
+    "severity": "critical",
+    "dose_unit": "mg"
+  },
+  {
+    "drug_code": "PREDNIS_5",
+    "name": "泼尼松",
+    "atc_code": "H02AB07",
+    "category": "hormonal",
+    "severity": "moderate",
+    "dose_unit": "mg"
+  },
+  {
+    "drug_code": "METHYL_4",
+    "name": "甲泼尼龙",
+    "atc_code": "H02AB04",
+    "category": "hormonal",
+    "severity": "moderate",
+    "dose_unit": "mg"
+  },
+  {
+    "drug_code": "IOHEXOL_100",
+    "name": "碘海醇注射液",
+    "atc_code": "V08AB02",
+    "category": "contrast_media",
+    "severity": "high",
+    "dose_unit": "ml"
+  },
+  {
+    "drug_code": "OMEPRAZ_20",
+    "name": "奥美拉唑肠溶胶囊",
+    "atc_code": "A02BC01",
+    "category": "gastrointestinal",
+    "severity": "low",
+    "dose_unit": "mg"
+  },
+  {
+    "drug_code": "LACTUL_100",
+    "name": "乳果糖口服液",
+    "atc_code": "A06AD11",
+    "category": "gastrointestinal",
+    "severity": "low",
+    "dose_unit": "ml"
+  },
+  {
+    "drug_code": "TACRO_1",
+    "name": "他克莫司",
+    "atc_code": "L04AD02",
+    "category": "immunosuppressant",
+    "severity": "critical",
+    "dose_unit": "mg"
+  },
+  {
+    "drug_code": "MYCOPHEN_500",
+    "name": "吗替麦考酚酯",
+    "atc_code": "L04AA06",
+    "category": "immunosuppressant",
+    "severity": "high",
+    "dose_unit": "mg"
+  },
+  {
+    "drug_code": "DIGOX_025",
+    "name": "地高辛",
+    "atc_code": "C01AA05",
+    "category": "cardiovascular",
+    "severity": "high",
+    "dose_unit": "mg"
+  },
+  {
+    "drug_code": "WARF_3",
+    "name": "华法林",
+    "atc_code": "B01AA03",
+    "category": "cardiovascular",
+    "severity": "high",
+    "dose_unit": "mg"
+  },
+  {
+    "drug_code": "INSULIN_REG",
+    "name": "正规胰岛素",
+    "atc_code": "A10AB01",
+    "category": "hormonal",
+    "severity": "critical",
+    "dose_unit": "iu"
+  },
+  {
+    "drug_code": "CYCLO_500",
+    "name": "环磷酰胺",
+    "atc_code": "L01AA01",
+    "category": "antineoplastic",
+    "severity": "critical",
+    "dose_unit": "mg"
+  }
+]

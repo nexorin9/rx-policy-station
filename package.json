@@ -1,0 +1,43 @@
+{
+  "name": "rx-policy-station",
+  "version": "0.1.0",
+  "private": true,
+  "description": "临床药师规则自配置中间件 — 结构化编辑 / 内容寻址 / Git-like 版本化 / 工作流状态机 / 审计 append-only + JSON-LD 自检包",
+  "license": "MIT",
+  "workspaces": [
+    "backend",
+    "frontend",
+    "shared",
+    "mock-adapter",
+    "eval"
+  ],
+  "scripts": {
+    "migrate": "npm run migrate -w backend",
+    "build": "npm run build --workspaces --if-present",
+    "samples:generate": "tsx scripts/generate-samples.ts",
+    "samples:verify": "tsx scripts/verify-samples.ts",
+    "dev:backend": "npm run dev -w backend",
+    "dev:frontend": "npm run dev -w frontend",
+    "dev:mock-adapter": "npm run dev -w mock-adapter",
+    "test": "npm test --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "bench": "npm run bench -w eval",
+    "bench:perf": "npm run bench:perf -w eval",
+    "coverage": "npm run coverage -w eval",
+    "rxpc": "tsx bin/rxpc.ts"
+  },
+  "bin": {
+    "rxpc": "bin/rxpc.ts"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.5.3",
+    "@types/commander": "^2.12.0",
+    "@types/node": "^20.12.7",
+    "commander": "^15.0.0",
+    "typescript": "^5.4.5"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "R0001",
+  "name": "肝功能不全患者禁用头孢哌酮",
+  "description": "Child-Pugh B/C 患者禁用头孢哌酮，避免加重肝肾负担",
+  "category": "special_population",
+  "severity": "block",
+  "when": {
+    "and": [
+      {
+        "op": "==",
+        "left": { "var": "drug.code" },
+        "right": "CEF_OPERAZONE"
+      },
+      {
+        "op": "in",
+        "left": { "var": "patient.hepatic_function" },
+        "right": ["B", "C"]
+      }
+    ]
+  },
+  "then": {
+    "verdict": "block",
+    "message_template": "{{patient.patient_hash}} 肝功能 {{patient.hepatic_function}} 禁用头孢哌酮，请改用其他抗菌药"
+  },
+  "target_codes": ["CEF_OPERAZONE"],
+  "target_departments": ["ICU", "INTERNAL", "INFECTIOUS"],
+  "effective_from": "2026-01-01T00:00:00Z",
+  "effective_to": "2026-12-31T23:59:59Z",
+  "requires_signoff": true,
+  "knowledge_source": "meikang",
+  "knowledge_version": "v3.2.1",
+  "tags": ["肝功能", "抗菌药", "头孢"]
+}

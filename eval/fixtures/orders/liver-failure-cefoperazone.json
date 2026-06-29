@@ -1,0 +1,34 @@
+{
+  "id": "ORD_0134",
+  "patient_hash": "p_0086aabbccddeeff",
+  "department": "INTERNAL",
+  "drug_code": "CEF_OPERAZONE",
+  "dose": {
+    "value": 1311.69,
+    "unit": "g",
+    "per": "dose"
+  },
+  "payer": "self",
+  "ts": "2026-05-22T03:31:00.000Z",
+  "patient_ctx": {
+    "patient_hash": "p_0086aabbccddeeff",
+    "age": 60,
+    "weight_kg": 57.18,
+    "height_cm": 181,
+    "serum_creatinine_mg_dl": 1.06,
+    "renal_function": "normal",
+    "hepatic_function": "B",
+    "pregnancy": false,
+    "allergy": [],
+    "history": []
+  },
+  "drug": {
+    "code": "CEF_OPERAZONE",
+    "name": "头孢哌酮钠舒巴坦钠",
+    "atc_code": "J01DD62",
+    "category": "antimicrobial",
+    "severity": "high",
+    "dose_unit": "g"
+  },
+  "_demo_note": "肝功能不全 + 头孢哌酮 — 命中 R0001（block）。脱敏样例：patient_hash 为 HMAC(工号+盐) 派生，非真实住院号。"
+}

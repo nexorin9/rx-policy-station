@@ -1,0 +1,92 @@
+# ===========================
+# Environment / Secrets
+# ===========================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.crt
+secrets/
+
+# ===========================
+# Python
+# ===========================
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+*.egg-info/
+
+# ===========================
+# Node.js / TypeScript
+# ===========================
+node_modules/
+dist/
+build/
+coverage/
+.next/
+.nuxt/
+.cache/
+.turbo/
+.parcel-cache/
+.npm/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+
+# ===========================
+# Runtime / Logs / Temp
+# ===========================
+logs/
+*.log
+tmp/
+temp/
+*.tmp
+*.temp
+.pid
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Data / Local artifacts
+# ===========================
+data/
+fixtures/runtime/
+.cache/
+
+# ===========================
+# IDE
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===========================
+# Round metadata (must NEVER enter project)
+# ===========================
+score.json
+progress.txt
+task.json
+discoveries.md
+rounds_log.tsv
+
+# ===========================
+# Build outputs
+# ===========================
+target/
+out/
+*.tar.gz
+*.zip

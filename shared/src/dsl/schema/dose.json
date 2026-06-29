@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://rx-policy-station.local/schema/dose.json",
+  "title": "Dose",
+  "description": "单次 / 周期剂量：含数值、单位、周期单位、最大周期上限。单位必须与 drug.dose_unit 对齐。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["value", "unit", "per"],
+  "properties": {
+    "value": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 1e6,
+      "description": "剂量数值（>0）"
+    },
+    "unit": {
+      "type": "string",
+      "enum": ["mg", "g", "ml", "iu", "ug", "tablet", "vial"],
+      "description": "剂量单位（必须与 drug.dose_unit 一致，否则 typecheck 拒绝）"
+    },
+    "per": {
+      "type": "string",
+      "enum": ["dose", "day", "h", "kg", "m2"],
+      "description": "周期单位：dose=单次 / day=每日 / h=每小时 / kg=每公斤 / m2=每平方米"
+    },
+    "max_per_period": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "per"],
+      "properties": {
+        "value": { "type": "number", "exclusiveMinimum": 0 },
+        "per": { "type": "string", "enum": ["dose", "day", "h"] }
+      },
+      "description": "周期内剂量上限（可选，超出则触发警告）"
+    },
+    "frequency_per_day": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 96,
+      "description": "每日给药次数（可选）"
+    }
+  }
+}

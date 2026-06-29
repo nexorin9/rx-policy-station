@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-06-29T03:34:21.259Z",
+  "fixture_summary": {
+    "drugs": 30,
+    "departments": 10,
+    "rules": 50,
+    "orders": 200
+  },
+  "system": {
+    "label": "rx-policy-station (shared evaluate)",
+    "timing_ms": 1,
+    "total": 200,
+    "tp": 110,
+    "fp": 0,
+    "fn": 0,
+    "tn": 90,
+    "precision": 1,
+    "recall": 1,
+    "fpr": 0,
+    "f1": 1,
+    "accuracy": 1,
+    "breakdown": {
+      "block": 53,
+      "warn": 33,
+      "info": 24,
+      "pass": 90
+    }
+  },
+  "baseline": {
+    "label": "SQL trigger baseline (PGlite CASE WHEN)",
+    "timing_ms": 37,
+    "total": 200,
+    "tp": 110,
+    "fp": 0,
+    "fn": 0,
+    "tn": 90,
+    "precision": 1,
+    "recall": 1,
+    "fpr": 0,
+    "f1": 1,
+    "accuracy": 1,
+    "breakdown": {
+      "block": 53,
+      "warn": 33,
+      "info": 24,
+      "pass": 90
+    }
+  },
+  "delta_vs_baseline": {
+    "recall": 0,
+    "precision": 0
+  },
+  "assertion": {
+    "tolerance": 0.05,
+    "recall_ok": true,
+    "precision_ok": true,
+    "overall_ok": true
+  }
+}

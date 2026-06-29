@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://rx-policy-station.local/schema/department.json",
+  "title": "Department",
+  "description": "科室主数据：科室编码、名称、级别（医保限用判定用）、专科类别。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["code", "name", "level"],
+  "properties": {
+    "code": {
+      "type": "string",
+      "pattern": "^[A-Z0-9_-]{2,16}$",
+      "description": "科室编码"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "level": {
+      "type": "string",
+      "enum": ["primary", "secondary", "tertiary"],
+      "description": "医院级别（一级 / 二级 / 三级，医保限用判定用）"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "internal",
+        "surgery",
+        "obstetrics",
+        "pediatrics",
+        "icu",
+        "emergency",
+        "pharmacy",
+        "oncology",
+        "cardiology",
+        "nephrology",
+        "infectious",
+        "other"
+      ]
+    },
+    "insurance_level": {
+      "type": "string",
+      "enum": ["A", "B", "C"],
+      "description": "医保等级（A 级=不限 / B 级=限二级以上 / C 级=限三级）"
+    }
+  }
+}

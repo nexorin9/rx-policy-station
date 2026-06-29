@@ -1,0 +1,19 @@
+{
+  "id": "rule_one",
+  "name": "R",
+  "category": "antimicrobial_stewardship",
+  "severity": "block",
+  "when": {
+    "op": "===",
+    "left": { "var": "patient.bogus" },
+    "right": { "eval": "process.exit(1)" }
+  },
+  "then": {
+    "verdict": "block",
+    "message_template": "ok"
+  },
+  "target_codes": [],
+  "target_departments": [],
+  "knowledge_source": "meikang",
+  "knowledge_version": "bad-version"
+}

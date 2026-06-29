@@ -1,0 +1,25 @@
+{
+  "name": "@rxps/eval",
+  "version": "0.1.0",
+  "private": true,
+  "description": "rx-policy-station · 评测与端到端 demo（bench + 端到端脚本）",
+  "license": "MIT",
+  "type": "module",
+  "main": "bench/index.ts",
+  "scripts": {
+    "bench": "tsx bench/eval.ts",
+    "bench:perf": "tsx bench/perf.ts",
+    "coverage": "tsx coverage/run.ts",
+    "coverage:mutation": "tsx coverage/mutation.ts",
+    "coverage:test": "vitest run coverage/__tests__/edge-regression.test.ts",
+    "demo": "bash demo.sh"
+  },
+  "dependencies": {
+    "@rxps/shared": "*",
+    "@electric-sql/pglite": "^0.5.3"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.4.5"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "R0001",
+  "name": "肝功能不全患者禁用头孢哌酮",
+  "description": "肝功能 Child-Pugh B/C 患者禁用头孢哌酮（demo 专用规则）",
+  "category": "special_population",
+  "severity": "block",
+  "when": {
+    "and": [
+      { "op": "==", "left": { "var": "drug.code" }, "right": "CEF_OPERAZONE" },
+      { "op": "in",  "left": { "var": "patient.hepatic_function" }, "right": ["B", "C"] }
+    ]
+  },
+  "then": {
+    "verdict": "block",
+    "message_template": "肝功能不全患者禁用头孢哌酮（医嘱 {{order.id}}，患者 {{patient.patient_hash}}）"
+  },
+  "target_codes": ["CEF_OPERAZONE"],
+  "target_departments": ["ICU", "INTERNAL", "INFECTIOUS"],
+  "knowledge_source": "meikang",
+  "knowledge_version": "v3.2.1",
+  "requires_signoff": true
+}

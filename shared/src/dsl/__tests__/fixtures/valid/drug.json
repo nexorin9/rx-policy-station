@@ -1,0 +1,10 @@
+{
+  "drug_code": "CEF_OPERAZONE",
+  "name": "头孢哌酮钠舒巴坦钠",
+  "atc_code": "J01DD62",
+  "category": "antimicrobial",
+  "severity": "high",
+  "dose_unit": "g",
+  "knowledge_source": "meikang",
+  "knowledge_version": "v3.2.1"
+}

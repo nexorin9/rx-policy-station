@@ -1,0 +1,21 @@
+{
+  "patient_hash": "p_a1b2c3d4e5f60718",
+  "age": 67,
+  "weight_kg": 62.5,
+  "height_cm": 168,
+  "serum_creatinine_mg_dl": 1.4,
+  "renal_function": "mild",
+  "hepatic_function": "B",
+  "pregnancy": false,
+  "allergy": [
+    {
+      "drug_code": "PEN_G",
+      "atc_prefix": "J01C",
+      "reaction": "皮疹"
+    }
+  ],
+  "history": [
+    { "code": "E11.9", "name": "2 型糖尿病" },
+    { "code": "K74.6", "name": "肝硬化" }
+  ]
+}

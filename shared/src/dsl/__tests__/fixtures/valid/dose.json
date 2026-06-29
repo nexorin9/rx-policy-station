@@ -1,0 +1,7 @@
+{
+  "value": 2.0,
+  "unit": "g",
+  "per": "dose",
+  "max_per_period": { "value": 8.0, "per": "day" },
+  "frequency_per_day": 2
+}

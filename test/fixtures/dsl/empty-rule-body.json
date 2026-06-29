@@ -1,0 +1,17 @@
+{
+  "id": "R0001704",
+  "name": "empty_rule_body_should_fail_at_typecheck",
+  "category": "dose_limit",
+  "severity": "block",
+  "when": false,
+  "then": {
+    "verdict": "block",
+    "message_template": "test empty rule body"
+  },
+  "target_codes": ["AMOX-500"],
+  "target_departments": ["CLINIC-01"],
+  "effective_from": "2026-01-01T00:00:00Z",
+  "requires_signoff": false,
+  "knowledge_source": "manual",
+  "knowledge_version": "v1.0.0"
+}
